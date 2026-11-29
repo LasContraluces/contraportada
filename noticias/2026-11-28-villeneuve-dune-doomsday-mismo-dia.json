@@ -2,7 +2,6 @@
   "titulo": "Villeneuve admite su decepción porque «Avengers: Doomsday» se estrene el mismo día que «Dune: Part Three»",
   "seccion": "cine",
   "fecha": "2026-11-28T09:55",
-  "portada": 1,
   "entradilla": "Las dos películas llegan el 18 de diciembre. El director dice que no podía mover la suya por los compromisos con IMAX.",
   "cuerpo": [
     "Denis Villeneuve ha contado a Time que se llevó una profunda decepción cuando Disney llevó «Avengers: Doomsday» al 18 de diciembre de 2026, la fecha de «Dune: Part Three». Su película no podía cambiar de día por los acuerdos con las salas IMAX.",
@@ -21,5 +20,6 @@
       "nombre": "Time",
       "url": "https://time.com/article/2026/11/27/denis-villeneuve-dune-part-three-james-bond/"
     }
-  ]
+  ],
+  "bajada": "2026-11-29T09:54"
 }

@@ -2,7 +2,6 @@
   "titulo": "Villeneuve, sobre las críticas a Pattinson como James Bond: «Nunca contentaremos a todo el mundo»",
   "seccion": "cine",
   "fecha": "2026-11-28T09:52",
-  "portada": 2,
   "entradilla": "El director contaba con una fuerte reacción al elegir al nuevo 007, y recuerda lo que pasó con Daniel Craig.",
   "cuerpo": [
     "Denis Villeneuve ha hablado con Time de la elección del nuevo Bond. La entrevista se hizo antes de que se anunciara a Robert Pattinson, y en ella el director ya daba por hecho que habría un huracán de reacciones.",
@@ -21,5 +20,6 @@
       "nombre": "Time",
       "url": "https://time.com/article/2026/11/27/denis-villeneuve-dune-part-three-james-bond/"
     }
-  ]
+  ],
+  "bajada": "2026-11-29T09:54"
 }

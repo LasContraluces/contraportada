@@ -273,20 +273,20 @@ def orden_ultimo(n):
 
 
 def reparto_portada(noticias):
-    """Apertura, secundarias y «Lo último». Los tráilers van en su columna, salvo que se fijen a mano
-    en la apertura o las secundarias, o que acaben de salir de ellas (campo «bajada»)."""
-    sin_trailers = [n for n in noticias if n["seccion"] != "trailers" or n.get("portada") or n.get("bajada")]
-    principal = next((n for n in sin_trailers if n.get("portada") == 1), None) or (sin_trailers[0] if sin_trailers else None)
+    """Apertura, secundarias y «Lo último». Los tráilers salen en su columna y también en «Lo último»
+    como una noticia más. Solo van a la apertura o las secundarias si se fijan a mano con «portada»."""
+    fijables = [n for n in noticias if n["seccion"] != "trailers" or n.get("portada")]
+    principal = next((n for n in fijables if n.get("portada") == 1), None) or (fijables[0] if fijables else None)
     if not principal:
         return None, [], []
-    resto = [n for n in sin_trailers if n is not principal]
-    secundarias = [n for n in resto if n.get("portada") == 2][:3]
-    for n in resto:
+    secundarias = [n for n in fijables if n is not principal and n.get("portada") == 2][:3]
+    for n in fijables:
         if len(secundarias) >= 3:
             break
-        if n not in secundarias:
+        if n is not principal and n not in secundarias:
             secundarias.append(n)
-    ultimas = sorted((n for n in resto if n not in secundarias), key=orden_ultimo, reverse=True)[:EN_PORTADA]
+    resto = [n for n in noticias if n is not principal and n not in secundarias]
+    ultimas = sorted(resto, key=orden_ultimo, reverse=True)[:EN_PORTADA]
     return principal, secundarias, ultimas
 
 

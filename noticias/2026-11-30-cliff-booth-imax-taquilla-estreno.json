@@ -2,7 +2,6 @@
   "titulo": "«The Further Mis-Adventures of Cliff Booth» suma 4,16 millones en su estreno en IMAX en Estados Unidos",
   "seccion": "taquilla",
   "fecha": "2026-11-30T09:21",
-  "portada": 2,
   "entradilla": "La película de David Fincher para Netflix solo se proyecta en 252 salas IMAX de AMC. En todo el mundo ha recaudado 5,8 millones.",
   "cuerpo": [
     "La secuela de «Érase una vez en Hollywood» ingresó 4,16 millones de dólares en Estados Unidos entre el miércoles y el domingo del puente de Acción de Gracias. De viernes a domingo hizo 2,65 millones. La media por sala en los cinco días ronda los 16.500 dólares.",
@@ -22,5 +21,6 @@
       "url": "https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281/"
     }
   ],
-  "imagen": "/imagenes/cliff-booth-ilustracion.jpg"
+  "imagen": "/imagenes/cliff-booth-ilustracion.jpg",
+  "bajada": "2026-11-30T18:37"
 }

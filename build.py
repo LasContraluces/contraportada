@@ -321,11 +321,12 @@ def portada(noticias, hoy, paginas_archivo_cache=()):
     if not principal:
         return pagina("La Contraportada — Noticias de cine y series", "Noticias de cine y series.", '<p class="vacio">Todavía no hay noticias.</p>', "portada", "/", hoy)
     arriba = [principal] + secundarias
-    trailers = [n for n in noticias if n["seccion"] == "trailers"][:4]
-    # Noticias que no son de la sección tráilers pero con vídeo, fijadas a mano en la 4.ª posición de la columna
+    # Los cuatro últimos tráilers que no están ya en la apertura o las secundarias
+    trailers = [n for n in noticias if n["seccion"] == "trailers" and n not in arriba][:4]
+    # Noticias que no son de la sección tráilers pero con vídeo, fijadas a mano en la 4.ª posición de la columna.
+    # Se añaden sin quitar sitio a los tráilers.
     for n in [n for n in noticias if n.get("columna_trailers") and n["seccion"] != "trailers"]:
         trailers.insert(3, n)
-    trailers = trailers[:4]
     total_paginas = 1 + len(paginas_archivo_cache)
 
     def secundaria(n):

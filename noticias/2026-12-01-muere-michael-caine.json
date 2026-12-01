@@ -11,8 +11,7 @@
     "Se retiró de la interpretación en octubre de 2023, tras «The Great Escaper», su última película.",
     "Los Teleñecos han publicado un comunicado en el que lo llaman «uno de los mejores actores de su generación o de cualquiera». Recuerdan que cada Navidad su Scrooge sigue encontrando la redención y la alegría."
   ],
-  "tmdb": "movie/155",
-  "pie_imagen": "Imagen de «El caballero oscuro»",
+  "pie_imagen": "Michael Caine",
   "fuentes": [
     {
       "nombre": "UPI (vía Yahoo)",
@@ -26,5 +25,6 @@
       "nombre": "DiscussingFilm",
       "url": "https://x.com/DiscussingFilm/status/2127820472310223219"
     }
-  ]
+  ],
+  "imagen": "/imagenes/muere-michael-caine.jpg"
 }

@@ -84,6 +84,7 @@ main.ancho { padding-top: 32px; display: flex; flex-direction: column; gap: 56px
 .secundarias.bajo-principal { border-top: 1px solid var(--linea); padding-top: 28px; }
 .secundarias.bajo-principal article { flex-direction: row; flex-wrap: wrap; gap: 20px; }
 .secundarias.bajo-principal .foto { flex: 1 1 260px; max-width: 340px; align-self: flex-start; }
+.secundarias.bajo-principal .video { flex: 1 1 260px; max-width: 340px; align-self: flex-start; }
 .secundarias.bajo-principal .texto { flex: 2 1 300px; min-width: 0; }
 .principal h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(30px, 4.4vw, 44px); line-height: 1.1; letter-spacing: -0.01em; color: var(--naranja); text-wrap: balance; }
 .principal .entradilla { font-size: 18px; color: var(--tinta-2); max-width: 62ch; }

@@ -331,7 +331,7 @@ def portada(noticias, hoy, paginas_archivo_cache=()):
 
     def secundaria(n):
         return f"""<article>
-{foto(n)}
+{video(n) if n.get("video") else foto(n)}
 <div class="texto">
 <div class="meta">{etiqueta(n)}<span>{fecha_corta(n["dt"])}</span></div>
 <h2><a href="{enlace(n)}">{e(n["titulo"])}</a></h2>

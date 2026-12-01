@@ -2,7 +2,6 @@
   "titulo": "Warner aplaza un día el estreno mundial de «Dune: Part Three» por la previsión de lluvias en Los Ángeles",
   "seccion": "cine",
   "fecha": "2026-12-01T07:39",
-  "portada": 2,
   "entradilla": "La alfombra pasa del martes 1 al miércoles 2 de diciembre. La llegada a los cines no cambia.",
   "cuerpo": [
     "Warner Bros. ha retrasado al miércoles 2 de diciembre el estreno mundial de «Dune: Part Three», previsto para este martes en Los Ángeles. En su comunicado, explica que lo decidió tras consultar con las autoridades de la ciudad, ante la previsión de mal tiempo, y que su prioridad es la seguridad de invitados, reparto y trabajadores.",
@@ -31,5 +30,6 @@
       "nombre": "CBR",
       "url": "https://cbr.com/dune-part-three-world-premiere-postponed"
     }
-  ]
+  ],
+  "bajada": "2026-12-01T20:03"
 }

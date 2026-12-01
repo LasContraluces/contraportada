@@ -4,9 +4,12 @@
   "fecha": "2026-12-01T07:39",
   "entradilla": "Prime Video estrenará en 2027 la película de acción real dirigida por Rawson Marshall Thurber.",
   "cuerpo": [
-    "Prime Video publicó el lunes las primeras imágenes de «Voltron», la versión con actores de la serie de animación de los años ochenta «Voltron: Defender of the Universe». Henry Cavill interpreta al rey Alrin, y Daniel Quinn-Toye, a Macallan Bryce. En las fotos aparecen también los cinco pilotos de los leones robot con sus trajes de colores.",
-    "El reparto incluye a Sterling K. Brown, Rita Ora, Alba Baptista, John Harlan Kim y Samson Kayo. Thurber, director de «Alerta roja», firma el guion con Ellen Shanman. También produce, junto a David Hoberman, Todd Lieberman y Bob Koplar.",
-    "La película irá directamente a la plataforma, después de que se descartara su paso por los cines. Está prevista para 2027, sin fecha concreta. El primer avance se anunció para este martes 1 de diciembre."
+    "Amazon MGM publicó el lunes seis imágenes de «Voltron», la versión con actores de la serie de animación de los años ochenta. La película parte de «Voltron: Defender of the Universe» y no de «Voltron: Legendary Defender», la producción de Netflix. Su director es Rawson Marshall Thurber, responsable de «Alerta roja» y «El rascacielos».",
+    "La historia sigue a unos nuevos pilotos, dos generaciones después de los originales. Thurber ha explicado a IGN que se enamoró de «Voltron» a los nueve años y que quería una película para niños y para adultos que crecieron con la serie. También asegura que no hace falta haber visto ningún episodio.",
+    "Henry Cavill interpreta al rey Alrin de Altea. Sterling K. Brown es el villano, Zarkon III, y Rita Ora la bruja Haggar. Daniel Quinn-Toye da vida a Macallan Bryce, piloto del León Verde.",
+    "Los demás pilotos son Alba Baptista como Ava (León Negro), John Harlan Kim como Nox (León Rojo), Tharanya Tharan como Tiki (León Azul) y Samson Kayo como Dako (León Amarillo). En las imágenes aparecen con trajes de colores, pero no se ven los leones ni el robot.",
+    "Thurber firma el guion con Ellen Shanman. Produce con David Hoberman, Todd Lieberman y Bob Koplar, de World Events Productions, la empresa propietaria de «Voltron». La película se rodó en Australia.",
+    "Irá directamente a Prime Video, sin pasar por los cines. Está prevista para 2027, sin fecha concreta. El primer avance se anunció para este martes a las 15:00, hora peninsular española."
   ],
   "tmdb": "movie/953295",
   "pie_imagen": "Imagen de «Voltron»",
@@ -18,6 +21,14 @@
     {
       "nombre": "ComingSoon",
       "url": "https://www.comingsoon.net/movies/news/2233876-voltron-henry-cavill-prime-video-live-action-movie-first-look-trailer-release-date"
+    },
+    {
+      "nombre": "Yahoo",
+      "url": "https://www.yahoo.com/entertainment/movies/trailers/articles/voltron-first-look-live-action-180000614.html"
+    },
+    {
+      "nombre": "GFPods",
+      "url": "https://gfpods.com/2026/11/30/voltron-live-action-first-look-images/"
     }
   ]
 }

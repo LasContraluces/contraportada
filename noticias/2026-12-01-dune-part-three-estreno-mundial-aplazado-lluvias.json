@@ -5,10 +5,12 @@
   "portada": 2,
   "entradilla": "La alfombra pasa del martes 1 al miércoles 2 de diciembre. La llegada a los cines no cambia.",
   "cuerpo": [
-    "Warner Bros. ha retrasado al miércoles 2 de diciembre el estreno mundial de «Dune: Part Three», previsto para este martes en Los Ángeles. El estudio tomó la decisión tras consultar con las autoridades de la ciudad, ante la previsión de mal tiempo, y alegó la seguridad de invitados, reparto y trabajadores.",
-    "El acto se mantiene en el TCL Chinese Theatre de Hollywood, a las 19:00 hora local. El Servicio Meteorológico Nacional de Estados Unidos activó un aviso por posibles inundaciones para este martes, de la 1:00 a las 22:00, con riesgo de carreteras anegadas, retrasos y árboles caídos.",
-    "El lunes, antes del estreno, parte del equipo coincidió en Los Ángeles para grabar una entrevista de radio en SiriusXM. Allí estuvieron Timothée Chalamet, Zendaya, Anya Taylor-Joy, Florence Pugh y Jason Momoa, junto a Denis Villeneuve y el compositor Hans Zimmer.",
-    "La película cierra la trilogía de Villeneuve y adapta «El mesías de Dune», de Frank Herbert. Se estrena en los cines de Estados Unidos el 18 de diciembre."
+    "Warner Bros. ha retrasado al miércoles 2 de diciembre el estreno mundial de «Dune: Part Three», previsto para este martes en Los Ángeles. En su comunicado, explica que lo decidió tras consultar con las autoridades de la ciudad, ante la previsión de mal tiempo, y que su prioridad es la seguridad de invitados, reparto y trabajadores.",
+    "El acto se mantiene en el TCL Chinese Theatre de Hollywood, a las 19:00 hora local. La alfombra roja y el pase para invitados del martes estaban programados para las 17:30. El Servicio Meteorológico Nacional de Estados Unidos activó un aviso por posibles inundaciones para este martes, de la 1:00 a las 22:00, con riesgo de carreteras anegadas, retrasos y árboles caídos.",
+    "El lunes, parte del equipo coincidió en Los Ángeles para grabar una entrevista de radio en SiriusXM. Allí estuvieron Timothée Chalamet, Zendaya, Anya Taylor-Joy, Florence Pugh y Jason Momoa, junto a Denis Villeneuve y el compositor Hans Zimmer.",
+    "Para el estreno se esperaba a Chalamet, Zendaya, Momoa, Pugh, Taylor-Joy y Javier Bardem. Robert Pattinson no iba a asistir porque está rodando en Londres «The Batman: Part II».",
+    "Chalamet vuelve como Paul Atreides y Zendaya como Chani. Momoa interpreta a Hayt, Pattinson a Scytale, Pugh a la princesa Irulan y Taylor-Joy a Alia. Completan el reparto Rebecca Ferguson, Josh Brolin, Charlotte Rampling y Bardem.",
+    "La película cierra la trilogía de Villeneuve y parte de «El mesías de Dune», de Frank Herbert. El director la ha definido como una adaptación libre, y por eso no lleva el título de la novela. La historia sigue a Paul años después de hacerse con el Imperio, frente a una conspiración y a visiones de su derrumbe. Dura 140 minutos y llega a los cines de Estados Unidos el 18 de diciembre."
   ],
   "video": "rGNc8RRggzo",
   "pie_imagen": "Imagen de «Dune: Part Three»",
@@ -20,6 +22,14 @@
     {
       "nombre": "The Hollywood Reporter",
       "url": "https://www.hollywoodreporter.com/movies/movie-news/dune-3-premiere-delayed-amid-l-a-flood-1236765082/"
+    },
+    {
+      "nombre": "Screen Rant",
+      "url": "https://screenrant.com/dune-part-3-los-angeles-premiere-postponed/"
+    },
+    {
+      "nombre": "CBR",
+      "url": "https://cbr.com/dune-part-three-world-premiere-postponed"
     }
   ]
 }

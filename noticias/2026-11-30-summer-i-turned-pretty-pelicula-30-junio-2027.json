@@ -2,7 +2,6 @@
   "titulo": "La película que cierra «El verano en que me enamoré» llegará a los cines el 30 de junio de 2027",
   "seccion": "cine",
   "fecha": "2026-11-30T18:30",
-  "portada": 2,
   "entradilla": "Amazon MGM estrenará en salas «The Summer I Turned Pretty: The Movie», el final de la serie de Prime Video. La dirige Jenny Han, autora de las novelas, en su debut como directora de cine.",
   "resumen": "Amazon MGM la estrenará en salas. Jenny Han debuta como directora y vuelve todo el reparto de la serie.",
   "cuerpo": [
@@ -28,5 +27,6 @@
       "nombre": "The Hollywood Reporter",
       "url": "https://www.hollywoodreporter.com/movies/movie-news/the-summer-i-turned-pretty-the-movie-title-release-date-1236764649/"
     }
-  ]
+  ],
+  "bajada": "2026-12-01T07:39"
 }

@@ -2,7 +2,6 @@
   "titulo": "Amazon MGM hace balance de 2026: «I Play Rocky» funciona y «How to Rob a Bank» todavía no saben por qué falló",
   "seccion": "industria",
   "fecha": "2026-11-30T18:31",
-  "portada": 2,
   "entradilla": "Kevin Wilson, jefe de distribución en cines de Amazon MGM, repasa el año con The Hollywood Reporter: el buen arranque de «I Play Rocky», el tropiezo de la película de David Leitch y el estreno exprés de «Ali G».",
   "resumen": "Kevin Wilson, jefe de distribución de Amazon MGM, repasa con The Hollywood Reporter los aciertos y fallos del año.",
   "cuerpo": [
@@ -20,5 +19,6 @@
       "nombre": "The Hollywood Reporter",
       "url": "https://www.hollywoodreporter.com/movies/movie-features/amazon-mgm-theatrical-i-play-rocky-rob-a-bank-bond-madden-1236764040/"
     }
-  ]
+  ],
+  "bajada": "2026-12-01T07:39"
 }

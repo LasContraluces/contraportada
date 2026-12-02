@@ -2,7 +2,6 @@
   "titulo": "HBO estrenará «Harry Potter» el día de Navidad con dos episodios seguidos",
   "seccion": "series",
   "fecha": "2026-12-01T19:55",
-  "portada": 2,
   "entradilla": "La serie llega el 25 de diciembre a HBO y HBO Max con sus dos primeros episodios. Los seis restantes se emitirán los domingos, del 3 de enero al 7 de febrero.",
   "cuerpo": [
     "HBO ha concretado cómo será el estreno de «Harry Potter». El 25 de diciembre, a las 12:00 de la noche en la costa del Pacífico (las 9:00 en España), se emitirán los dos primeros episodios de la primera temporada. Saldrán en HBO y en HBO Max.",
@@ -17,5 +16,6 @@
       "nombre": "TheWrap",
       "url": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-premiere-details-release-schedule/"
     }
-  ]
+  ],
+  "bajada": "2026-12-02T07:13"
 }

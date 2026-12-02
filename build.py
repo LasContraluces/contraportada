@@ -61,11 +61,17 @@ def fecha_larga(dt):
 
 
 def enlace(n):
-    return f"/noticia/{n['slug']}.html"
+    """Dirección de la noticia. Si lleva «enlace» (un artículo publicado en otra web), la tarjeta va directa a él."""
+    return n.get("enlace") or f"/noticia/{n['slug']}.html"
+
+
+def enlace_completo(n):
+    destino = enlace(n)
+    return destino if destino.startswith("http") else URL + destino
 
 
 def etiqueta(n):
-    return f'<a class="etiqueta {n["seccion"]}" href="/{n["seccion"]}.html">{e(SECCIONES[n["seccion"]][1])}</a>'
+    return f'<a class="etiqueta {n["seccion"]}" href="/{n["seccion"]}.html">{e(n.get("etiqueta") or SECCIONES[n["seccion"]][1])}</a>'
 
 
 def nombres_fuentes(n):
@@ -441,7 +447,7 @@ def indice(noticias):
 
 
 def feed(noticias):
-    items = "".join(f"""<item><title>{e(n["titulo"])}</title><link>{URL}{enlace(n)}</link><guid>{URL}{enlace(n)}</guid>
+    items = "".join(f"""<item><title>{e(n["titulo"])}</title><link>{enlace_completo(n)}</link><guid>{enlace_completo(n)}</guid>
 <pubDate>{n["dt"].strftime("%a, %d %b %Y %H:%M:%S +0100")}</pubDate><description>{e(n["entradilla"])}</description></item>
 """ for n in noticias[:30])
     return f"""<?xml version="1.0" encoding="UTF-8"?>
@@ -475,6 +481,8 @@ def main():
         shutil.rmtree(salida)
     salida.mkdir()
     for n in noticias:
+        if n.get("enlace"):  # artículo publicado en otra web: no tiene página propia aquí
+            continue
         (salida / f"{n['slug']}.html").write_text(pagina_noticia(n, noticias, hoy), encoding="utf-8")
     (RAIZ / "feed.xml").write_text(feed(noticias), encoding="utf-8")
     (RAIZ / "buscar.html").write_text(pagina_buscar(hoy), encoding="utf-8")

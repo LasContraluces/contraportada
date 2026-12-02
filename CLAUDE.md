@@ -39,6 +39,7 @@ Se publica con GitHub Pages en https://contraportada.lascontraluces.com (rama `m
 }
 ```
 
+- `enlace` (opcional): dirección de un artículo publicado en otra web (por ejemplo, un artículo de Las Contraluces). La tarjeta, el buscador y el feed apuntan directo a ella y `build.py` no genera `noticia/<slug>.html`. Va con `etiqueta` (opcional, texto de la etiqueta en lugar del nombre de la sección, p. ej. «Artículo») y `fuentes` con el nombre del autor.
 - `enlace_video` (opcional): `{"texto": "Ver el vídeo en Instagram", "url": "https://..."}`. Pone un enlace al final del cuerpo de la noticia, para vídeos que no se pueden incrustar (Instagram, X...).
 - `columna_trailers: true` (opcional): fija una noticia con vídeo que no es de la sección tráilers en la 4.ª posición de «Tráilers de la semana». Se añade a los cuatro últimos tráilers, sin quitarles sitio. Los tráilers que están en la apertura o las secundarias no se repiten en la columna.
 - `portada`: `1` para la noticia de apertura (solo una), `2` para las tres secundarias. Si se omite, entra por fecha en «Lo último». Al publicar una apertura nueva, quitar el `portada` de la anterior. Los tráilers salen en la columna «Tráilers de la semana» y además en «Lo último» como una noticia más (regla de Jose, 30 nov 2026). Si llevan `portada` salen en la apertura o las secundarias, con el vídeo en lugar de la foto.

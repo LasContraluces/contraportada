@@ -5,9 +5,12 @@
   "portada": 2,
   "entradilla": "La serie de Quinn Shephard llegó al primer puesto del ranking global en su segunda semana. Lleva 20,3 millones de visualizaciones en tres semanas.",
   "cuerpo": [
-    "Netflix ha renovado «The Body». Quinn Shephard, creadora, volverá a coordinar la serie junto a Gina Gammell. La primera temporada se estrenó el 11 de noviembre y fue número uno del ranking global de series en su segunda semana. Del 23 al 29 de noviembre quedó segunda, con 5,7 millones de visualizaciones.",
-    "En tres semanas suma 20,3 millones de visualizaciones. Ha entrado en el top 10 de más de 90 países y ha sido número uno en 45.",
-    "La serie, de ocho episodios, sigue a un grupo de alumnas de un colegio católico que empiezan a tener visiones proféticas después de que una novatada de su equipo de baile salga mal en la noche de Halloween de 2004. El pueblo entra en histeria colectiva. Protagonizan Kristina Bogic, Sara Boustany, Sofia Wylie, Geena Meszaros, Shirley Chen y Gabby Windey, ganadora de «The Traitors». Producen Peter Chernin y Amy Israel por North Road Television Studios, y Riley Keough y Sacha Ben Harroche por Felix Culpa."
+    "Netflix ha renovado «The Body». Quinn Shephard, creadora de la serie, volverá a coordinarla junto a Gina Gammell. La primera temporada se estrenó el 11 de noviembre y no ha salido del top 10 de series en inglés de la plataforma desde entonces. Fue número uno del ranking global en su segunda semana y del 23 al 29 de noviembre quedó segunda, con 5,7 millones de visualizaciones.",
+    "En tres semanas suma 20,3 millones de visualizaciones, que Netflix calcula dividiendo las horas vistas entre la duración total. Ha entrado en el top 10 de más de 90 países y ha sido número uno en 45. Según The Hollywood Reporter, tiene el sello «Certified Fresh» de Rotten Tomatoes y su repercusión en redes sociales y plataformas de música es todavía mayor.",
+    "Shephard y Gammell lo celebraron con un comunicado en el que dan las gracias a «daddy Netflix», un guiño a «daddy Franklin», un personaje de la serie. Jinny Howe, directora de series con guion de Netflix para EE. UU. y Canadá, dijo que desde la primera presentación el proyecto les pareció ambicioso, un poco peligroso y completamente original. Todavía no hay sinopsis ni reparto de la segunda temporada.",
+    "La serie, de ocho episodios y ambientada en el cambio de siglo, sigue a un grupo de alumnas de un colegio católico que empiezan a tener visiones proféticas después de que una novatada de su equipo de baile salga mal en la noche de Halloween de 2004. El pueblo entra en histeria colectiva.",
+    "El reparto de la primera temporada lo encabezan Kristina Bogic (Anya Butler), Geena Meszaros (Lisbeth Anderson), Sara Boustany (Elise Zakaria), Sofia Wylie (Grace Franklin), Shirley Chen (Maddie Delaney), Jackson Kelly (Leo Anderson), Louisa Krause (Catherine Anderson) y Nnamdi Asomugha (el padre Franklin). Completan el elenco Gabby Windey, ganadora de «The Traitors», como la entrenadora Shauna Miller, Motell Foster, Orlando Norman, Marcel Ruiz, Ashley Madekwe, Bella Neuspiel, Sarah Abbott, Emily Roman, Michela Luci, Julia Lowe, Cale Ambrozic, Kyra y Phallon Pierce, Chloe Longname, Anna Tierney y Christine Solomon.",
+    "Shephard y Gammell son productoras ejecutivas, además de showrunners. Producen también Peter Chernin y Amy Israel, por North Road Television Studios, y Riley Keough y Sacha Ben Harroche, por Felix Culpa."
   ],
   "tmdb": "tv/291507",
   "pie_imagen": "Imagen de «The Body»",
@@ -15,6 +18,18 @@
     {
       "nombre": "Deadline",
       "url": "https://deadline.com/2026/12/the-body-renewed-season-2-netflix-1237237970/"
+    },
+    {
+      "nombre": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/the-body-renewed-season-2-netflix-1236767372/"
+    },
+    {
+      "nombre": "Variety",
+      "url": "https://variety.com/2026/tv/news/the-body-renewed-season-2-netflix-1236963168/"
+    },
+    {
+      "nombre": "Collider",
+      "url": "https://collider.com/the-body-season-2-renewed-netflix/"
     }
   ]
 }

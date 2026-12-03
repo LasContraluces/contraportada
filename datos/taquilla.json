@@ -1,26 +1,26 @@
 {
-  "periodo": "Fin de semana del 20 al 22 de noviembre, en millones de dólares",
-  "fuente": "The Numbers",
+  "periodo": "Fin de semana del 27 al 29 de noviembre, en millones de dólares",
+  "fuente": "Box Office Mojo",
   "lista": [
     {
-      "titulo": "The Hunger Games: Sunrise on the Reaping",
-      "cifra": "119,3"
+      "titulo": "Los juegos del hambre: Amanecer en la cosecha",
+      "cifra": "56,2"
     },
     {
-      "titulo": "I Play Rocky",
-      "cifra": "9,3"
+      "titulo": "Focker In-Law",
+      "cifra": "25,6"
+    },
+    {
+      "titulo": "Hexed",
+      "cifra": "20,1"
     },
     {
       "titulo": "Ebenezer",
-      "cifra": "7,8"
+      "cifra": "8,6"
     },
     {
-      "titulo": "The Cat in the Hat",
-      "cifra": "6,7"
-    },
-    {
-      "titulo": "Godzilla Minus Zero",
-      "cifra": "2,8"
+      "titulo": "I Play Rocky",
+      "cifra": "6,9"
     }
   ]
 }

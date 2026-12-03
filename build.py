@@ -221,12 +221,14 @@ def fila(n):
 
 def cajas_laterales():
     partes = []
-    taq = dato("taquilla")
-    if taq:
+    for archivo, nombre in (("taquilla", "Taquilla de EE. UU."), ("taquilla_global", "Taquilla mundial")):
+        taq = dato(archivo)
+        if not taq:
+            continue
         filas = "".join(
             f'<li><span class="puesto">{i}</span><span class="nombre">{e(p["titulo"])}</span><span class="cifra">{e(p["cifra"])}</span></li>'
             for i, p in enumerate(taq["lista"], 1))
-        partes.append(f'<div class="caja"><h2>Taquilla de EE. UU.</h2><p class="nota">{e(taq["periodo"])}</p><ol>{filas}</ol><p class="nota">Fuente: {e(taq["fuente"])}</p></div>')
+        partes.append(f'<div class="caja"><h2>{nombre}</h2><p class="nota">{e(taq["periodo"])}</p><ol>{filas}</ol><p class="nota">Fuente: {e(taq["fuente"])}</p></div>')
     est = dato("estrenos")
     if est:
         filas = "".join(

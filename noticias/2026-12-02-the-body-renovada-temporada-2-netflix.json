@@ -2,7 +2,6 @@
   "titulo": "Netflix renueva «The Body» por una segunda temporada",
   "seccion": "series",
   "fecha": "2026-12-02T17:30",
-  "portada": 2,
   "entradilla": "La serie de Quinn Shephard llegó al primer puesto del ranking global en su segunda semana. Lleva 20,3 millones de visualizaciones en tres semanas.",
   "cuerpo": [
     "Netflix ha renovado «The Body». Quinn Shephard, creadora de la serie, volverá a coordinarla junto a Gina Gammell. La primera temporada se estrenó el 11 de noviembre y no ha salido del top 10 de series en inglés de la plataforma desde entonces. Fue número uno del ranking global en su segunda semana y del 23 al 29 de noviembre quedó segunda, con 5,7 millones de visualizaciones.",
@@ -31,5 +30,6 @@
       "nombre": "Collider",
       "url": "https://collider.com/the-body-season-2-renewed-netflix/"
     }
-  ]
+  ],
+  "bajada": "2026-12-03T04:00"
 }

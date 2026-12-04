@@ -2,7 +2,6 @@
   "titulo": "«Kennedy», con Michael Fassbender, se estrena en Netflix el 25 de marzo de 2027",
   "seccion": "series",
   "fecha": "2026-12-04T06:04",
-  "portada": 2,
   "entradilla": "La primera temporada tendrá ocho episodios y arranca en los años treinta. Netflix ha publicado además las primeras imágenes.",
   "cuerpo": [
     "Netflix ya tiene fecha para «Kennedy», su serie dramática sobre la familia más conocida de la política estadounidense: el 25 de marzo de 2027, con una primera temporada de ocho episodios.",
@@ -19,5 +18,6 @@
       "url": "https://variety.com/2026/tv/news/kennedy-netflix-series-release-date-first-look-photos-1236964607/"
     }
   ],
-  "imagen": "/imagenes/kennedy-familia.png"
+  "imagen": "/imagenes/kennedy-familia.png",
+  "bajada": "2026-12-04T19:45"
 }

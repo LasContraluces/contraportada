@@ -399,6 +399,17 @@ def paginas_seccion(clave, noticias, hoy):
     return salida
 
 
+def lista_completa(n):
+    """Lista opcional al final de la noticia (nominados, ganadores), agrupada por categorías."""
+    lista = n.get("lista")
+    if not lista:
+        return ""
+    bloques = "".join(
+        f"<h3>{e(c['categoria'])}</h3><ul>" + "".join(f"<li>{e(x)}</li>" for x in c["nominados"]) + "</ul>"
+        for c in lista["categorias"])
+    return f"<h2>{e(lista['titulo'])}</h2>{bloques}"
+
+
 def pagina_noticia(n, noticias, hoy):
     parrafos = "".join(f"<p>{e(p)}</p>" for p in n.get("cuerpo", []))
     fuentes = ", ".join(f'<a href="{e(f["url"])}" rel="noopener">{e(f["nombre"])}</a>' for f in n.get("fuentes", []))
@@ -418,7 +429,7 @@ def pagina_noticia(n, noticias, hoy):
 <h1>{e(n["titulo"])}</h1>
 <p class="entradilla">{e(n["entradilla"])}</p>
 {medio}
-<div class="cuerpo">{parrafos}</div>
+<div class="cuerpo">{parrafos}{lista_completa(n)}</div>
 <p class="fuentes">Fuente original: {fuentes}</p>
 </article>
 <section class="bloque">

@@ -2,7 +2,6 @@
   "titulo": "«La Odisea» bate el récord de los Critics Choice con 19 nominaciones y «La bola negra» logra 11",
   "seccion": "cine",
   "fecha": "2026-12-04T19:00",
-  "portada": 1,
   "entradilla": "La película de Christopher Nolan supera las 18 candidaturas de «Barbie». La de Los Javis es ya la cinta de habla no inglesa más nominada en la historia de estos premios.",
   "cuerpo": [
     "«La Odisea» suma 19 candidaturas a la 32ª edición de los Critics Choice Awards, la cifra más alta que ha conseguido una película en estos premios. El récord anterior eran las 18 de «Barbie». Le siguen «Dune: Parte tres» y «La bola negra», con 11 cada una, y «Proyecto Salvación», con nueve.",
@@ -280,5 +279,6 @@
         ]
       }
     ]
-  }
+  },
+  "bajada": "2026-12-05T15:20"
 }

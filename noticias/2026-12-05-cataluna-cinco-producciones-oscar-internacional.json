@@ -2,7 +2,6 @@
   "titulo": "Cataluña tiene cinco producciones en la carrera por el Oscar a la mejor película internacional",
   "seccion": "industria",
   "fecha": "2026-12-05T15:17",
-  "portada": 2,
   "entradilla": "Cinco candidatas presentadas por Argentina, Paraguay, Ecuador, Marruecos y Reino Unido cuentan con coproducción catalana. La preselección se anuncia el 15 de diciembre.",
   "cuerpo": [
     "Cataluña participa en cinco de las películas que optan a entrar en la preselección del Oscar internacional: «La virgen de la tosquera» (Argentina), «Narciso» (Paraguay), «Hiedra» (Ecuador), «Strawberries» (Marruecos) y «Rehearsals for a Revolution», de la iraní Pegah Ahangarani, que representa a Reino Unido. Las nuevas normas de la categoría permiten además optar a cineastas en el exilio y a ganadoras de grandes festivales de 2026.",
@@ -18,5 +17,6 @@
       "nombre": "Variety",
       "url": "https://variety.com/2026/film/global/catalonia-fasten-films-miyagi-rehearsals-for-a-revolution-1236965714/"
     }
-  ]
+  ],
+  "bajada": "2026-12-06T07:45"
 }

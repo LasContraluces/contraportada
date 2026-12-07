@@ -1,0 +1,174 @@
+{
+  "titulo": "«Beef» encabeza los Globos de Oro de televisión con cinco nominaciones",
+  "seccion": "series",
+  "fecha": "2026-12-07T14:33",
+  "portada": 2,
+  "entradilla": "«La diplomática», «DTF St. Louis» y «Al este del Edén» tienen cuatro cada una. «Slow Horses» suma tres, y «The Pitt» y «Furious» se quedan en dos.",
+  "cuerpo": [
+    "«Beef» opta a mejor serie limitada y tiene cuatro nominaciones de interpretación: Carey Mulligan y Oscar Isaac como protagonistas, y Cailee Spaeny y Charles Melton en los papeles de reparto. Es la serie con más candidaturas en los Globos de Oro de 2027, que se entregan el 10 de enero.",
+    "«La diplomática» compite como mejor drama, con Keri Russell, Rufus Sewell y Allison Janney. «DTF St. Louis» está en serie limitada, con Jason Bateman, David Harbour y Linda Cardellini. «Al este del Edén» aparece en la misma categoría, con Florence Pugh, Christopher Abbott y Hoon Lee. «Slow Horses» tiene mejor drama, Gary Oldman y Jack Lowden.",
+    "En drama están también «Carrie», «Furious», «El caballero de los Siete Reinos» y «The Pitt», cuyo protagonista, Noah Wyle, opta a mejor actor. En comedia compiten «The Bear», «Hacks», «Margo tiene problemas de dinero», «Solo asesinatos en el edificio», «Spider-Noir» y «Widow’s Bay». «The Bear», «Hacks», «Margo tiene problemas de dinero» y «Widow’s Bay» suman tres cada una. «Ted Lasso» no está como serie, pero Jason Sudeikis y Hannah Waddingham sí son candidatos.",
+    "Michelle Pfeiffer está nominada dos veces: como actriz dramática por «The Madison» y de reparto por «Margo tiene problemas de dinero». Kate O’Flynn, por «Widow’s Bay», también opta en cine por «Tender Loving Care». Zendaya está por «Euphoria» en televisión y por «The Drama» en cine.",
+    "Fuera de las series, hay seis candidatos en stand-up y seis en podcast, la categoría que se estrenó el año pasado."
+  ],
+  "tmdb": "tv/154385",
+  "pie_imagen": "Imagen de «Beef»",
+  "fuentes": [
+    {
+      "nombre": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/golden-globes-nominations-2027-nominees-list-1236770475/"
+    },
+    {
+      "nombre": "Variety",
+      "url": "https://variety.com/2026/film/awards/golden-globes-nominations-2027-1236963529/"
+    }
+  ],
+  "lista": {
+    "titulo": "Todos los nominados de televisión",
+    "categorias": [
+      {
+        "categoria": "Mejor serie dramática",
+        "nominados": [
+          "«Carrie»",
+          "«La diplomática»",
+          "«Furious»",
+          "«El caballero de los Siete Reinos»",
+          "«The Pitt»",
+          "«Slow Horses»"
+        ]
+      },
+      {
+        "categoria": "Mejor serie, musical o comedia",
+        "nominados": [
+          "«The Bear»",
+          "«Hacks»",
+          "«Margo tiene problemas de dinero»",
+          "«Solo asesinatos en el edificio»",
+          "«Spider-Noir»",
+          "«Widow’s Bay»"
+        ]
+      },
+      {
+        "categoria": "Mejor serie limitada, antología o película para televisión",
+        "nominados": [
+          "«Bait»",
+          "«Beef»",
+          "«DTF St. Louis»",
+          "«Al este del Edén»",
+          "«Half Man»",
+          "«Love Story: John F. Kennedy Jr. & Carolyn Bessette»"
+        ]
+      },
+      {
+        "categoria": "Mejor actor en serie dramática",
+        "nominados": [
+          "Sterling K. Brown, «Paradise»",
+          "Colin Farrell, «Sugar»",
+          "Tom Hardy, «MobLand»",
+          "Gary Oldman, «Slow Horses»",
+          "Rufus Sewell, «La diplomática»",
+          "Noah Wyle, «The Pitt»"
+        ]
+      },
+      {
+        "categoria": "Mejor actriz en serie dramática",
+        "nominados": [
+          "Carrie Coon, «The Gilded Age»",
+          "Chase Infiniti, «The Testaments»",
+          "Michelle Pfeiffer, «The Madison»",
+          "Emmy Rossum, «Furious»",
+          "Keri Russell, «La diplomática»",
+          "Zendaya, «Euphoria»"
+        ]
+      },
+      {
+        "categoria": "Mejor actor en serie de comedia o musical",
+        "nominados": [
+          "Jeremy Allen White, «The Bear»",
+          "Nicolas Cage, «Spider-Noir»",
+          "Steve Carell, «Rooster»",
+          "Ethan Hawke, «The Lowdown»",
+          "Matthew Rhys, «Widow’s Bay»",
+          "Jason Sudeikis, «Ted Lasso»"
+        ]
+      },
+      {
+        "categoria": "Mejor actriz en serie de comedia o musical",
+        "nominados": [
+          "Ayo Edebiri, «The Bear»",
+          "Elle Fanning, «Margo tiene problemas de dinero»",
+          "Tina Fey, «The Four Seasons»",
+          "Lisa Kudrow, «The Comeback»",
+          "Jean Smart, «Hacks»",
+          "Hannah Waddingham, «Ted Lasso»"
+        ]
+      },
+      {
+        "categoria": "Mejor actor en serie limitada o película para televisión",
+        "nominados": [
+          "Christopher Abbott, «Al este del Edén»",
+          "Riz Ahmed, «Bait»",
+          "Javier Bardem, «Cape Fear»",
+          "Jason Bateman, «DTF St. Louis»",
+          "Jamie Bell, «Half Man»",
+          "Oscar Isaac, «Beef»"
+        ]
+      },
+      {
+        "categoria": "Mejor actriz en serie limitada o película para televisión",
+        "nominados": [
+          "Amy Adams, «Cape Fear»",
+          "Julia Garner, «The Altruists»",
+          "Carey Mulligan, «Beef»",
+          "Sarah Pidgeon, «Love Story: John F. Kennedy Jr. & Carolyn Bessette»",
+          "Florence Pugh, «Al este del Edén»",
+          "Anya Taylor-Joy, «Lucky»"
+        ]
+      },
+      {
+        "categoria": "Mejor actor de reparto en televisión",
+        "nominados": [
+          "Harrison Ford, «Shrinking»",
+          "David Harbour, «DTF St. Louis»",
+          "Hoon Lee, «Al este del Edén»",
+          "Jack Lowden, «Slow Horses»",
+          "Charles Melton, «Beef»",
+          "Ben Whishaw, «Black Doves»"
+        ]
+      },
+      {
+        "categoria": "Mejor actriz de reparto en televisión",
+        "nominados": [
+          "Linda Cardellini, «DTF St. Louis»",
+          "Hannah Einbinder, «Hacks»",
+          "Allison Janney, «La diplomática»",
+          "Kate O’Flynn, «Widow’s Bay»",
+          "Michelle Pfeiffer, «Margo tiene problemas de dinero»",
+          "Cailee Spaeny, «Beef»"
+        ]
+      },
+      {
+        "categoria": "Mejor actuación de stand-up en televisión",
+        "nominados": [
+          "Jamie Foxx, «Take Care of Yourself»",
+          "Nikki Glaser, «Good Girl»",
+          "Marcello Hernández, «American Boy»",
+          "Trevor Noah, «Joy in the Trenches»",
+          "Wanda Sykes, «Legacy»",
+          "Ramy Youssef, «In Love»"
+        ]
+      },
+      {
+        "categoria": "Mejor podcast",
+        "nominados": [
+          "«Conan O’Brien Needs a Friend»",
+          "«Good Hang with Amy Poehler»",
+          "«Las Culturistas with Matt Rogers and Bowen Yang»",
+          "«The Mel Robbins Podcast»",
+          "«SmartLess»",
+          "«This American Life»"
+        ]
+      }
+    ]
+  }
+}

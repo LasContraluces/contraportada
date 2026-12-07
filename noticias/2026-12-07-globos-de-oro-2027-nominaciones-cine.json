@@ -1,0 +1,199 @@
+{
+  "titulo": "«La Odisea» lidera los Globos de Oro con nueve nominaciones y «La bola negra» suma siete",
+  "seccion": "cine",
+  "fecha": "2026-12-07T14:32",
+  "portada": 1,
+  "entradilla": "La película de Christopher Nolan opta a mejor drama, dirección, banda sonora, canción y taquilla, además de cuatro candidaturas de interpretación. «The Invite», de Olivia Wilde, también tiene siete.",
+  "cuerpo": [
+    "Cara Delevingne y Mike Colter han anunciado las nominaciones de la 84.ª edición de los Globos de Oro. La gala será el 10 de enero de 2027 en el Beverly Hilton, presentada por Nikki Glaser, y se emitirá en CBS y Paramount+. Cada categoría tiene seis candidatos, salvo logro cinematográfico y de taquilla, que tiene ocho.",
+    "«La Odisea» suma nueve. Está en mejor película dramática, dirección (Nolan), banda sonora (Ludwig Göransson), canción («When I’m Home», de James Blake, Göransson, Nolan y Travis Scott) y taquilla. Matt Damon opta a mejor actor dramático, John Leguizamo a actor de reparto y Anne Hathaway y Samantha Morton a actriz de reparto.",
+    "«La bola negra» tiene siete: película dramática, película de habla no inglesa, dirección (Javier Calvo y Javier Ambrossi), guion, banda sonora (Raül Refree), canción («La Nieve») y actor de reparto (Guitarricadelafuente).",
+    "«The Invite» también suma siete: película de comedia, dirección y actriz de comedia (las dos para Wilde), guion (Will McCormack y Rashida Jones), actor de comedia (Seth Rogen) y reparto (Penélope Cruz y Edward Norton). «The Debut» tiene seis, entre ellas dirección para Jesse Eisenberg y actriz de comedia para Julianne Moore. «Wild Horse Nine» tiene cinco, con Martin McDonagh en dirección. «Proyecto Salvación» opta a película de comedia, actor (Ryan Gosling) y banda sonora (Daniel Pemberton).",
+    "Sandra Hüller está nominada dos veces: como actriz dramática por «Rose» y de reparto por «Fatherland». «Dune: Parte tres» solo aparece en banda sonora (Hans Zimmer). «Spider-Man: Brand New Day», que Sony presentó en comedia, solo está nominada en taquilla.",
+    "El premio Cecil B. DeMille de este año es para Sylvester Stallone."
+  ],
+  "imagen": "/imagenes/globos-de-oro-2027-trofeo.jpg",
+  "pie_imagen": "Trofeo de los Globos de Oro",
+  "fuentes": [
+    {
+      "nombre": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/golden-globes-nominations-2027-nominees-list-1236770475/"
+    },
+    {
+      "nombre": "Variety",
+      "url": "https://variety.com/2026/film/awards/golden-globes-nominations-2027-1236963529/"
+    }
+  ],
+  "lista": {
+    "titulo": "Todos los nominados de cine",
+    "categorias": [
+      {
+        "categoria": "Mejor película dramática",
+        "nominados": [
+          "«All of a Sudden»",
+          "«Club Kid»",
+          "«Fjord»",
+          "«La bola negra»",
+          "«La Odisea»",
+          "«Possible Love»"
+        ]
+      },
+      {
+        "categoria": "Mejor película, musical o comedia",
+        "nominados": [
+          "«The Debut»",
+          "«I Play Rocky»",
+          "«The Invite»",
+          "«Obsession»",
+          "«Proyecto Salvación»",
+          "«Wild Horse Nine»"
+        ]
+      },
+      {
+        "categoria": "Mejor película de animación",
+        "nominados": [
+          "«Coyote vs. Acme»",
+          "«Iron Boy»",
+          "«Ray Gunn»",
+          "«Tangles»",
+          "«Toy Story 5»",
+          "«Wildwood»"
+        ]
+      },
+      {
+        "categoria": "Mejor película de habla no inglesa",
+        "nominados": [
+          "«All of a Sudden»",
+          "«Fatherland»",
+          "«Fjord»",
+          "«La bola negra»",
+          "«Minotaur»",
+          "«Possible Love»"
+        ]
+      },
+      {
+        "categoria": "Logro cinematográfico y de taquilla",
+        "nominados": [
+          "«Backrooms»",
+          "«Godzilla Minus Zero»",
+          "«Michael»",
+          "«Obsession»",
+          "«La Odisea»",
+          "«Spider-Man: Brand New Day»",
+          "«Toy Story 5»",
+          "«You Can See Everything»"
+        ]
+      },
+      {
+        "categoria": "Mejor dirección",
+        "nominados": [
+          "Javier Calvo y Javier Ambrossi, «La bola negra»",
+          "Jesse Eisenberg, «The Debut»",
+          "Alejandro G. Iñárritu, «Digger»",
+          "Martin McDonagh, «Wild Horse Nine»",
+          "Christopher Nolan, «La Odisea»",
+          "Olivia Wilde, «The Invite»"
+        ]
+      },
+      {
+        "categoria": "Mejor guion",
+        "nominados": [
+          "«La bola negra»",
+          "«Possible Love»",
+          "«The Debut»",
+          "«All of a Sudden»",
+          "«The Invite»",
+          "«Wild Horse Nine»"
+        ]
+      },
+      {
+        "categoria": "Mejor actor dramático",
+        "nominados": [
+          "Matt Damon, «La Odisea»",
+          "Pedro Pascal, «Behemoth!»",
+          "Robert Pattinson, «Primetime»",
+          "Andrew Scott, «Elsinore»",
+          "Sebastian Stan, «Fjord»",
+          "John Turturro, «The Only Living Pickpocket in New York»"
+        ]
+      },
+      {
+        "categoria": "Mejor actriz dramática",
+        "nominados": [
+          "Emily Blunt, «El día de la revelación»",
+          "Jeon Do-yeon, «Possible Love»",
+          "Virginie Efira, «All of a Sudden»",
+          "Sandra Hüller, «Rose»",
+          "Renate Reinsve, «Fjord»",
+          "Léa Seydoux, «Gentle Monster»"
+        ]
+      },
+      {
+        "categoria": "Mejor actor de comedia o musical",
+        "nominados": [
+          "Yura Borisov, «Artificial»",
+          "Tom Cruise, «Digger»",
+          "Ryan Gosling, «Proyecto Salvación»",
+          "Anthony Ippolito, «I Play Rocky»",
+          "John Malkovich, «Wild Horse Nine»",
+          "Seth Rogen, «The Invite»"
+        ]
+      },
+      {
+        "categoria": "Mejor actriz de comedia o musical",
+        "nominados": [
+          "Olivia Colman, «Wicker»",
+          "Hannah Einbinder, «Teenage Sex and Death at Camp Miasma»",
+          "Julianne Moore, «The Debut»",
+          "Inde Navarrette, «Obsession»",
+          "Olivia Wilde, «The Invite»",
+          "Zendaya, «The Drama»"
+        ]
+      },
+      {
+        "categoria": "Mejor actor de reparto",
+        "nominados": [
+          "Andrew Garfield, «Artificial»",
+          "Paul Giamatti, «The Debut»",
+          "Guitarricadelafuente, «La bola negra»",
+          "John Leguizamo, «La Odisea»",
+          "Edward Norton, «The Invite»",
+          "Sam Rockwell, «Wild Horse Nine»"
+        ]
+      },
+      {
+        "categoria": "Mejor actriz de reparto",
+        "nominados": [
+          "Penélope Cruz, «The Invite»",
+          "Anne Hathaway, «La Odisea»",
+          "Sandra Hüller, «Fatherland»",
+          "Samantha Morton, «La Odisea»",
+          "Kate O’Flynn, «Tender Loving Care»",
+          "Tao Okamoto, «All of a Sudden»"
+        ]
+      },
+      {
+        "categoria": "Mejor banda sonora",
+        "nominados": [
+          "Damon Albarn, «Artificial»",
+          "The Behemoth! Collective, «Behemoth!»",
+          "Ludwig Göransson, «La Odisea»",
+          "Daniel Pemberton, «Proyecto Salvación»",
+          "Raül Refree, «La bola negra»",
+          "Hans Zimmer, «Dune: Parte tres»"
+        ]
+      },
+      {
+        "categoria": "Mejor canción",
+        "nominados": [
+          "«I Knew It, I Knew You», de «Toy Story 5» (Jack Antonoff y Taylor Swift)",
+          "«La Nieve», de «La bola negra» (Lucas Durán, Guitarricadelafuente y Raül Refree)",
+          "«This City May Have Chewed Me Up (But It Hasn’t Spit Me Out)», de «The Debut» (Jesse Eisenberg)",
+          "«When I’m Home», de «La Odisea» (James Blake, Ludwig Göransson, Christopher Nolan y Travis Scott)",
+          "«Your God Is Sleeping», de «Behemoth!» (Lukas Frank)",
+          "«The Better Part of Bravery», de «Wildwood» (Colin Meloy)"
+        ]
+      }
+    ]
+  }
+}

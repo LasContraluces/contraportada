@@ -1,0 +1,22 @@
+{
+  "titulo": "The New York Times compra Letterboxd por 330 millones de dólares",
+  "seccion": "industria",
+  "fecha": "2026-12-07T17:40",
+  "portada": 2,
+  "entradilla": "The New York Times Company ha anunciado un acuerdo para adquirir Letterboxd, la red social de aficionados al cine, por 330 millones de dólares en efectivo.",
+  "resumen": "El Times paga 330 millones en efectivo por la red social de cine. El cierre se espera en el primer trimestre de 2027.",
+  "cuerpo": [
+    "The New York Times Company (NYSE: NYT) ha anunciado que ha firmado un acuerdo para comprar Letterboxd. Paga 330 millones de dólares en efectivo, con los ajustes habituales de cierre. Vende Tiny Ltd junto con los cofundadores de Letterboxd Limited. La operación debería cerrarse en el primer trimestre de 2027.",
+    "Letterboxd nació en 2011 y tiene 35 millones de miembros, que registran, puntúan y reseñan lo que ven. Su equipo directivo sigue en sus puestos, con los cofundadores Matthew Buchanan, Karl von Randow y Catherine Buchanan al frente. La plataforma seguirá funcionando como producto independiente desde Auckland, Nueva Zelanda. Buchanan pasará a reportar a Joy Robins, miembro del comité ejecutivo del Times.",
+    "La web seguirá siendo gratuita, con suscripciones de pago opcionales, como hasta ahora. Según el Times, Letterboxd ya es rentable y suma al beneficio operativo ajustado de la compañía desde el primer día.",
+    "Meredith Kopit Levien, presidenta y consejera delegada del Times, situó la compra junto a las de Wirecutter, The Athletic y Wordle. Dijo que el cine y el hábito de ver contenido encajan en la estrategia de la empresa de tener productos a los que la gente acude por su nombre. Buchanan dijo que el Times es el hogar ideal a largo plazo para Letterboxd.",
+    "Allen & Company ha sido asesor financiero del Times y Morgan, Lewis & Bockius su asesor legal principal. LionTree Advisors ha asesorado financieramente a Letterboxd, con Chapman Tripp y Norton Rose Fulbright como asesores legales."
+  ],
+  "imagen": "/imagenes/letterboxd-logo.jpg",
+  "credito_imagen": "Letterboxd",
+  "pie_imagen": "Logotipo de Letterboxd",
+  "fuentes": [
+    {"nombre": "The New York Times Company", "url": "https://www.nytco.com/press/letterboxd/"},
+    {"nombre": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/business/business-news/letterboxd-bought-by-new-york-times-for-330-million-1236770598/"}
+  ]
+}

@@ -2,7 +2,6 @@
   "titulo": "«Possible Love» gana la mejor película en los premios de la crítica de Los Ángeles",
   "seccion": "cine",
   "fecha": "2026-12-07T11:48",
-  "portada": 2,
   "entradilla": "El drama de Lee Chang-dong se lleva también el guion y la interpretación principal, que comparte Jeon Do-yeon con Andrew Scott.",
   "cuerpo": [
     "La Asociación de Críticos de Cine de Los Ángeles anunció el domingo sus premios, la víspera de las nominaciones a los Globos de Oro. «Possible Love», de Netflix, ganó tres: película, guion (Lee Chang-dong y Oh Jung-mi) e interpretación principal para Jeon Do-yeon. Es la primera que se lleva esos tres premios desde «Tár». La finalista a mejor película fue «You Can See Everything», de A24.",
@@ -115,5 +114,6 @@
       "nombre": "Variety",
       "url": "https://variety.com/2026/film/awards/los-angeles-film-critics-lafca-winners-2026-1236967081/"
     }
-  ]
+  ],
+  "bajada": "2026-12-07T15:15"
 }

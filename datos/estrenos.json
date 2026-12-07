@@ -1,45 +1,12 @@
 {
   "nota": "Fechas de estreno en Estados Unidos",
   "lista": [
-    {
-      "dia": "1 dic",
-      "titulo": "Trinity",
-      "donde": "Netflix"
-    },
-    {
-      "dia": "2 dic",
-      "titulo": "Bad Monkey, temporada 2",
-      "donde": "Apple TV"
-    },
-    {
-      "dia": "2 dic",
-      "titulo": "The Man with the Bag",
-      "donde": "Prime Video"
-    },
-    {
-      "dia": "2 dic",
-      "titulo": "La bola negra",
-      "donde": "Netflix"
-    },
-    {
-      "dia": "3 dic",
-      "titulo": "Pride and Prejudice",
-      "donde": "Netflix"
-    },
-    {
-      "dia": "4 dic",
-      "titulo": "Violent Night 2",
-      "donde": "cines"
-    },
-    {
-      "dia": "4 dic",
-      "titulo": "Behemoth!",
-      "donde": "cines"
-    },
-    {
-      "dia": "4 dic",
-      "titulo": "14th",
-      "donde": "Netflix"
-    }
+    {"dia": "7 dic", "titulo": "You, Me & Tuscany", "donde": "Netflix"},
+    {"dia": "8 dic", "titulo": "Only Murders in the Building, nueva temporada", "donde": "Hulu"},
+    {"dia": "10 dic", "titulo": "The Murder of JonBenét Ramsey", "donde": "Netflix"},
+    {"dia": "10 dic", "titulo": "Permafrost", "donde": "Netflix"},
+    {"dia": "11 dic", "titulo": "Bad Day", "donde": "Netflix"},
+    {"dia": "11 dic", "titulo": "The Odyssey y Project Hail Mary, reestreno", "donde": "cines IMAX"},
+    {"dia": "11 dic", "titulo": "George Michael: The Faith Tour", "donde": "cines"}
   ]
 }

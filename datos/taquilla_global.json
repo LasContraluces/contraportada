@@ -1,22 +1,11 @@
 {
-  "periodo": "Fin de semana del 27 al 29 de noviembre, estimaciones en millones de dólares. En EE. UU. suma los cinco días de Acción de Gracias",
+  "periodo": "Fin de semana del 4 al 6 de diciembre, estimaciones en millones de dólares",
   "fuente": "Deadline",
   "lista": [
-    {
-      "titulo": "Los juegos del hambre: Amanecer en la cosecha",
-      "cifra": "138"
-    },
-    {
-      "titulo": "Focker In-Law",
-      "cifra": "60,5"
-    },
-    {
-      "titulo": "Hexed",
-      "cifra": "57"
-    },
-    {
-      "titulo": "Ebenezer",
-      "cifra": "21,2"
-    }
+    {"titulo": "Los juegos del hambre: Amanecer en la cosecha", "cifra": "50,1"},
+    {"titulo": "Hexed", "cifra": "22,4"},
+    {"titulo": "Focker In-Law", "cifra": "19,5"},
+    {"titulo": "Violent Night 2", "cifra": "11,6"},
+    {"titulo": "Spider-Man: Brand New Day", "cifra": "9"}
   ]
 }

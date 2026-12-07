@@ -1,26 +1,11 @@
 {
-  "periodo": "Fin de semana del 27 al 29 de noviembre, en millones de dólares",
-  "fuente": "Box Office Mojo",
+  "periodo": "Fin de semana del 4 al 6 de diciembre, estimaciones en millones de dólares",
+  "fuente": "Variety, The Hollywood Reporter",
   "lista": [
-    {
-      "titulo": "Los juegos del hambre: Amanecer en la cosecha",
-      "cifra": "56,2"
-    },
-    {
-      "titulo": "Focker In-Law",
-      "cifra": "25,6"
-    },
-    {
-      "titulo": "Hexed",
-      "cifra": "20,1"
-    },
-    {
-      "titulo": "Ebenezer",
-      "cifra": "8,6"
-    },
-    {
-      "titulo": "I Play Rocky",
-      "cifra": "6,9"
-    }
+    {"titulo": "Los juegos del hambre: Amanecer en la cosecha", "cifra": "21,7"},
+    {"titulo": "Focker In-Law", "cifra": "9,1"},
+    {"titulo": "Violent Night 2", "cifra": "7,5"},
+    {"titulo": "Hexed", "cifra": "7,2"},
+    {"titulo": "Spider-Man: Brand New Day", "cifra": "5"}
   ]
 }

@@ -2,7 +2,6 @@
   "titulo": "«La Odisea» lidera los Globos de Oro con nueve nominaciones y «La bola negra» suma siete",
   "seccion": "cine",
   "fecha": "2026-12-07T14:32",
-  "portada": 1,
   "entradilla": "La película de Christopher Nolan opta a mejor drama, dirección, banda sonora, canción y taquilla, además de cuatro candidaturas de interpretación. «The Invite», de Olivia Wilde, también tiene siete.",
   "cuerpo": [
     "Cara Delevingne y Mike Colter han anunciado las nominaciones de la 84.ª edición de los Globos de Oro. La gala será el 10 de enero de 2027 en el Beverly Hilton, presentada por Nikki Glaser, y se emitirá en CBS y Paramount+. Cada categoría tiene seis candidatos, salvo logro cinematográfico y de taquilla, que tiene ocho.",
@@ -195,5 +194,6 @@
         ]
       }
     ]
-  }
+  },
+  "bajada": "2026-12-07T17:22"
 }

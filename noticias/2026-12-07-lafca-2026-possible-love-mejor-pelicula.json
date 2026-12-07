@@ -1,0 +1,119 @@
+{
+  "titulo": "«Possible Love» gana la mejor película en los premios de la crítica de Los Ángeles",
+  "seccion": "cine",
+  "fecha": "2026-12-07T11:48",
+  "portada": 2,
+  "entradilla": "El drama de Lee Chang-dong se lleva también el guion y la interpretación principal, que comparte Jeon Do-yeon con Andrew Scott.",
+  "cuerpo": [
+    "La Asociación de Críticos de Cine de Los Ángeles anunció el domingo sus premios, la víspera de las nominaciones a los Globos de Oro. «Possible Love», de Netflix, ganó tres: película, guion (Lee Chang-dong y Oh Jung-mi) e interpretación principal para Jeon Do-yeon. Es la primera que se lleva esos tres premios desde «Tár». La finalista a mejor película fue «You Can See Everything», de A24.",
+    "Es la segunda película en coreano que gana el premio gordo, después de «Parásitos». Jeon Do-yeon había ganado días antes el premio de la crítica de Nueva York. Comparte el premio con Andrew Scott por «Elsinore».",
+    "Ryusuke Hamaguchi se llevó la dirección por «All of a Sudden», que también ganó el premio a la interpretación de reparto de Tao Okamoto, a medias con Sophie Okonedo («Mouse»). Okonedo ya había ganado en Nueva York.",
+    "La sorpresa fue la película en lengua no inglesa: ganó «La Gradiva», que no es la candidata oficial de Francia al Oscar, por delante de «All of a Sudden».",
+    "«You Can See Everything», de Nathan Fielder y Lance Oppenheim, ganó el documental. «Iron Boy» ganó animación y dejó de finalista a «Wildwood». «The Odyssey», de Christopher Nolan, solo logró un puesto de finalista, el de Samantha Morton en reparto."
+  ],
+  "lista": {
+    "titulo": "Ganadores",
+    "categorias": [
+      {
+        "categoria": "Película",
+        "nominados": [
+          "«Possible Love»"
+        ]
+      },
+      {
+        "categoria": "Director",
+        "nominados": [
+          "Ryusuke Hamaguchi, «All of a Sudden»"
+        ]
+      },
+      {
+        "categoria": "Interpretación principal",
+        "nominados": [
+          "Jeon Do-yeon, «Possible Love»",
+          "Andrew Scott, «Elsinore»"
+        ]
+      },
+      {
+        "categoria": "Interpretación de reparto",
+        "nominados": [
+          "Tao Okamoto, «All of a Sudden»",
+          "Sophie Okonedo, «Mouse»"
+        ]
+      },
+      {
+        "categoria": "Guion",
+        "nominados": [
+          "«Possible Love»"
+        ]
+      },
+      {
+        "categoria": "Fotografía",
+        "nominados": [
+          "«Fatherland», Łukasz Żal"
+        ]
+      },
+      {
+        "categoria": "Montaje",
+        "nominados": [
+          "«Once Upon a Time in Harlem»"
+        ]
+      },
+      {
+        "categoria": "Música",
+        "nominados": [
+          "«Behemoth!»"
+        ]
+      },
+      {
+        "categoria": "Diseño de producción",
+        "nominados": [
+          "«Backrooms», Danny Vermette"
+        ]
+      },
+      {
+        "categoria": "Vestuario",
+        "nominados": [
+          "«I Love Boosters», Shirley Kurata"
+        ]
+      },
+      {
+        "categoria": "Película no inglesa",
+        "nominados": [
+          "«La Gradiva»"
+        ]
+      },
+      {
+        "categoria": "Documental",
+        "nominados": [
+          "«You Can See Everything»"
+        ]
+      },
+      {
+        "categoria": "Animación",
+        "nominados": [
+          "«Iron Boy»"
+        ]
+      },
+      {
+        "categoria": "Premio Generación Nueva",
+        "nominados": [
+          "Beth de Araújo, «Josephine»"
+        ]
+      },
+      {
+        "categoria": "Premio Experimental",
+        "nominados": [
+          "«Dry Leaf», Alexandre Koberidze"
+        ]
+      }
+    ]
+  },
+  "tmdb": "movie/1483525",
+  "pie_imagen": "Imagen de «Possible Love»",
+  "fuentes": [
+    {
+      "nombre": "Variety",
+      "url": "https://variety.com/2026/film/awards/los-angeles-film-critics-lafca-winners-2026-1236967081/"
+    }
+  ]
+}

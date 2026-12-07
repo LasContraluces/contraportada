@@ -2,7 +2,6 @@
   "titulo": "Lily Collins será Audrey Hepburn en «Golightly», la película de Gia Coppola sobre el rodaje de «Desayuno con diamantes»",
   "seccion": "cine",
   "fecha": "2026-12-06T21:15",
-  "portada": 1,
   "entradilla": "La película ya tiene título definitivo y Olivia Milch se ha incorporado para escribir el guion a partir de un primer texto de Alena Smith.",
   "cuerpo": [
     "La película que Gia Coppola prepara sobre el rodaje de «Desayuno con diamantes» ya tiene título definitivo: «Golightly». Lily Collins interpretará a Audrey Hepburn, un fichaje que se anunció hace tiempo. El drama cuenta cómo se hizo el clásico de 1961, con personajes como el escritor Truman Capote, la figurinista Edith Head y el director Blake Edwards.",
@@ -18,5 +17,6 @@
     }
   ],
   "imagen": "/imagenes/golightly-milch-coppola-collins-hepburn.png",
-  "credito_imagen": "Valerie Terranova/Getty Images; Monica Schipper/Getty Images"
+  "credito_imagen": "Valerie Terranova/Getty Images; Monica Schipper/Getty Images",
+  "bajada": "2026-12-07T11:50"
 }

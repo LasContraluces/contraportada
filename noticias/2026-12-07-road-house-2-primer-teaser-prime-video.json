@@ -2,7 +2,6 @@
   "titulo": "Primer teaser de «Road House 2»: Jake Gyllenhaal vuelve a repartir el 31 de marzo en Prime Video",
   "seccion": "cine",
   "fecha": "2026-12-07T17:20",
-  "portada": 1,
   "columna_trailers": true,
   "entradilla": "Prime Video ha publicado el primer teaser de la secuela del remake de 2024. La película se estrena el 31 de marzo de 2027 en la plataforma.",
   "cuerpo": [
@@ -23,5 +22,6 @@
       "nombre": "Prime Video (YouTube)",
       "url": "https://www.youtube.com/watch?v=TdtTf-A-GFY"
     }
-  ]
+  ],
+  "bajada": "2026-12-08T09:40"
 }

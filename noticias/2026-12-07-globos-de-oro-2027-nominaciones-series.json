@@ -2,7 +2,6 @@
   "titulo": "«Beef» encabeza los Globos de Oro de televisión con cinco nominaciones",
   "seccion": "series",
   "fecha": "2026-12-07T14:33",
-  "portada": 2,
   "entradilla": "«La diplomática», «DTF St. Louis» y «Al este del Edén» tienen cuatro cada una. «Slow Horses» suma tres, y «The Pitt» y «Furious» se quedan en dos.",
   "cuerpo": [
     "«Beef» opta a mejor serie limitada y tiene cuatro nominaciones de interpretación: Carey Mulligan y Oscar Isaac como protagonistas, y Cailee Spaeny y Charles Melton en los papeles de reparto. Es la serie con más candidaturas en los Globos de Oro de 2027, que se entregan el 10 de enero.",
@@ -170,5 +169,6 @@
         ]
       }
     ]
-  }
+  },
+  "bajada": "2026-12-08T09:40"
 }

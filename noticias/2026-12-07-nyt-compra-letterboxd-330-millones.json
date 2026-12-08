@@ -2,7 +2,6 @@
   "titulo": "The New York Times compra Letterboxd por 330 millones de dólares",
   "seccion": "industria",
   "fecha": "2026-12-07T17:40",
-  "portada": 2,
   "entradilla": "The New York Times Company ha anunciado un acuerdo para adquirir Letterboxd, la red social de aficionados al cine, por 330 millones de dólares en efectivo.",
   "resumen": "El Times paga 330 millones en efectivo por la red social de cine. El cierre se espera en el primer trimestre de 2027.",
   "cuerpo": [
@@ -16,7 +15,14 @@
   "credito_imagen": "Letterboxd",
   "pie_imagen": "Logotipo de Letterboxd",
   "fuentes": [
-    {"nombre": "The New York Times Company", "url": "https://www.nytco.com/press/letterboxd/"},
-    {"nombre": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/business/business-news/letterboxd-bought-by-new-york-times-for-330-million-1236770598/"}
-  ]
+    {
+      "nombre": "The New York Times Company",
+      "url": "https://www.nytco.com/press/letterboxd/"
+    },
+    {
+      "nombre": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/business/business-news/letterboxd-bought-by-new-york-times-for-330-million-1236770598/"
+    }
+  ],
+  "bajada": "2026-12-08T09:40"
 }

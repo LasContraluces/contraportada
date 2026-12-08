@@ -10,11 +10,12 @@
     "En el cine codirigió «Sin City» (2005) y su secuela (2014) con Robert Rodriguez, y dirigió en solitario «The Spirit» (2008). Zack Snyder adaptó «300», estrenada en 2007. En julio había publicado sus memorias, «Push the Wall»."
   ],
   "tmdb": "movie/187",
-  "pie_imagen": "Imagen de «Sin City»",
+  "pie_imagen": "Frank Miller",
   "fuentes": [
     {
       "nombre": "The Hollywood Reporter",
       "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/"
     }
-  ]
+  ],
+  "imagen": "/imagenes/frank-miller.jpg"
 }

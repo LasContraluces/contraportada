@@ -2,7 +2,6 @@
   "titulo": "«Los Simpson contra el futuro: La película»",
   "seccion": "trailers",
   "fecha": "2026-12-08T09:55",
-  "portada": 1,
   "entradilla": "La familia vuelve al cine casi veinte años después y estrena teaser parodiando «Vengadores: Doomsday». Llega en septiembre de 2027.",
   "cuerpo": [
     "20th Century Studios ha publicado el primer teaser de la segunda película de Los Simpson, en el que Homer y Bart se disfrazan para reírse del próximo gran estreno de Marvel. En España se titulará «Los Simpson contra el futuro: La película» y la historia enfrenta a la familia con sus versiones futuras.",
@@ -18,5 +17,6 @@
       "nombre": "Variety",
       "url": "https://variety.com/2026/tv/news/simpsons-movie-2-trailer-avengers-doomsday-1236825406/"
     }
-  ]
+  ],
+  "bajada": "2026-12-08T18:31"
 }

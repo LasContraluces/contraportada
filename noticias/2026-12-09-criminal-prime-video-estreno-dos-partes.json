@@ -1,18 +1,23 @@
 {
-  "titulo": "«Criminal» se estrenará en Prime Video en dos partes, el 13 y el 27 de enero",
-  "seccion": "series",
+  "titulo": "«Criminal»",
+  "seccion": "trailers",
   "fecha": "2026-12-09T19:05",
   "portada": 1,
-  "entradilla": "La serie con Charlie Hunnam, Adria Arjona, Luke Evans y Emilia Clarke llega en dos bloques de cuatro episodios. Prime Video ha confirmado las fechas en X.",
+  "entradilla": "Prime Video publica el primer tráiler de la serie con Charlie Hunnam, Adria Arjona, Luke Evans y Emilia Clarke, basada en los cómics de Ed Brubaker y Sean Phillips. Se estrena en dos partes, el 13 y el 27 de enero.",
   "cuerpo": [
-    "Prime Video ha confirmado en X las fechas de estreno de «Criminal», basada en la serie de cómics del mismo nombre. Se emitirá en dos partes de cuatro episodios cada una: la primera, «Coward», el 13 de enero de 2027, y la segunda, «Lawless», el 27 de enero. Los episodios de cada parte se publican todos el mismo día.",
-    "La historia empieza con dos amigos criminales de nacimiento. Leo Patterson (Charlie Hunnam) intenta salir del mundo en el que se crio. Ricky Lawless (Gus Halper) quiere seguir los pasos de su padre, un forajido legendario. En su órbita están Greta (Adria Arjona), una ladrona de coches de lengua afilada que conoce a Leo de antes, y Mallory (Emilia Clarke), la novia de Ricky, que teme lo que él sea capaz de hacer para salir adelante.",
-    "Luke Evans, Richard Jenkins, Kadeem Hardison, John Hawkes y Logan Browning completan el reparto principal. Entre los secundarios figuran Michael Mando, Garrett Hedlund, Patrick J. Adams y Pat Healy.",
+    "Prime Video ha publicado el tráiler oficial de «Criminal», su adaptación de la serie de cómics de Ed Brubaker y Sean Phillips. Son ocho episodios divididos en dos partes de cuatro: la primera, «Coward», se estrena el 13 de enero de 2027 y la segunda, «Lawless», el 27 de enero. Cada parte se publica entera el mismo día.",
+    "«Coward» sigue a dos amigos criminales de nacimiento. Leo Patterson (Charlie Hunnam) intenta salir del mundo en el que se crio. Ricky Lawless (Gus Halper) quiere seguir los pasos de su padre, un forajido legendario. En su órbita están Greta (Adria Arjona), una ladrona de coches de lengua afilada que conoce a Leo de antes, y Mallory (Emilia Clarke), la novia de Ricky, que teme lo que él sea capaz de hacer para salir adelante.",
+    "«Lawless» gira en torno a Tracy Lawless (Luke Evans), que hace veinte años eligió el Ejército antes que la cárcel y no volvió la vista atrás.",
+    "Richard Jenkins, Kadeem Hardison, John Hawkes y Logan Browning completan el reparto principal. Entre los secundarios figuran Michael Mando, Garrett Hedlund, Patrick J. Adams y Pat Healy.",
     "Anna Boden y Ryan Fleck figuran entre los productores ejecutivos, junto con Jordan Harper, Sarah Carbiener, Dee Rees y Halley Gross."
   ],
   "tmdb": "tv/243214",
   "pie_imagen": "Imagen de «Criminal»",
   "fuentes": [
+    {
+      "nombre": "Prime Video",
+      "url": "https://www.youtube.com/watch?v=YJf49_iHCok"
+    },
     {
       "nombre": "Prime Video en X",
       "url": "https://x.com/PrimeVideo/status/2130694240611054044"
@@ -20,6 +25,11 @@
     {
       "nombre": "Amazon MGM Studios",
       "url": "https://press.amazonmgmstudios.com/us/en/press-release/family-runs-deep-prime-video-releases-teaser-and-f"
+    },
+    {
+      "nombre": "The Playlist",
+      "url": "https://theplaylist.net/criminal-trailer-charlie-hunnam-adria-arjona-emilia-clarke-prime-video-20261209/"
     }
-  ]
+  ],
+  "video": "YJf49_iHCok"
 }

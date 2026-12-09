@@ -2,7 +2,6 @@
   "titulo": "«Spaceballs: The New One»",
   "seccion": "trailers",
   "fecha": "2026-12-09T15:20",
-  "portada": 1,
   "entradilla": "Amazon MGM Studios publica el primer tráiler de la secuela de «La loca historia de las galaxias», con Rick Moranis de vuelta como Dark Helmet. Llega a los cines el 23 de abril de 2027.",
   "cuerpo": [
     "Amazon MGM Studios ha publicado el primer tráiler oficial de «Spaceballs: The New One», la secuela de la parodia de «Star Wars» de Mel Brooks (en España, «La loca historia de las galaxias»). Dura 1:48 y está lleno de chistes sobre sagas, reboots y secuelas nostálgicas. La película se estrena en cines el 23 de abril de 2027.",
@@ -23,5 +22,6 @@
       "nombre": "Amazon MGM Studios",
       "url": "https://www.youtube.com/watch?v=ykEF7XkoZUY"
     }
-  ]
+  ],
+  "bajada": "2026-12-09T19:05"
 }

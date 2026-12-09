@@ -2,7 +2,6 @@
   "titulo": "Muere Frank Miller, autor de «Sin City» y «El regreso del Caballero Oscuro», a los 69 años",
   "seccion": "cine",
   "fecha": "2026-12-08T17:00",
-  "portada": 2,
   "entradilla": "El dibujante y guionista murió el domingo 6 de diciembre en un hospital de Nueva York.",
   "cuerpo": [
     "El dibujante y guionista Frank Miller murió el domingo 6 de diciembre en un hospital de Nueva York, a los 69 años. Su hermano, Steve Miller, ha atribuido la muerte a una enfermedad cardiovascular.",
@@ -17,5 +16,6 @@
       "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/"
     }
   ],
-  "imagen": "/imagenes/frank-miller.jpg"
+  "imagen": "/imagenes/frank-miller.jpg",
+  "bajada": "2026-12-09T08:40"
 }

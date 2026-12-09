@@ -9,12 +9,13 @@
     "Peele lleva unos tres años trabajando en este guion. En las últimas semanas había empezado a contactar con gente para los equipos técnicos, señal de que ya veía el texto listo. El visto bueno definitivo del estudio llegó después del Día de Acción de Gracias.",
     "Será la cuarta película de Peele con Universal. Debutó como director con «Déjame salir» (2017), que le valió el Oscar al mejor guion original, y siguió con «Nosotros» (2019) y «Nope» (2022). Esta última se estrenó hace casi cinco años."
   ],
-  "tmdb": "movie/762504",
-  "pie_imagen": "Imagen de «Nope»",
+  "pie_imagen": "Jordan Peele",
   "fuentes": [
     {
       "nombre": "Deadline",
       "url": "https://deadline.com/2026/12/jordan-peele-next-movie-universal-2-1237243834/"
     }
-  ]
+  ],
+  "imagen": "/imagenes/jordan-peele.jpg",
+  "credito_imagen": "Vivien Killilea / Getty Images for IMDb"
 }

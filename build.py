@@ -275,9 +275,8 @@ def trozos(lista, tam):
 
 
 def orden_ultimo(n):
-    """Las noticias que salen de la apertura o las secundarias llevan «bajada» (hora en que se quitaron)
-    y entran las primeras en «Lo último», con esa hora en lugar de la de publicación."""
-    return datetime.fromisoformat(n["bajada"]) if n.get("bajada") else n["dt"]
+    """«Lo último» va siempre por fecha de publicación, vengan o no las noticias de la portada."""
+    return n["dt"]
 
 
 def reparto_portada(noticias):

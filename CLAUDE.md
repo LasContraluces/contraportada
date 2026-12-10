@@ -45,7 +45,7 @@ Se publica con GitHub Pages en https://contraportada.lascontraluces.com (rama `m
 - `columna_trailers: true` (opcional): fija una noticia con vídeo que no es de la sección tráilers en la 4.ª posición de «Tráilers de la semana». Se añade a los cuatro últimos tráilers, sin quitarles sitio. Los tráilers que están en la apertura o las secundarias no se repiten en la columna.
 - `portada`: `1` para la noticia de apertura (solo una), `2` para las tres secundarias. Si se omite, entra por fecha en «Lo último». Al publicar una apertura nueva, quitar el `portada` de la anterior. Los tráilers salen en la columna «Tráilers de la semana» y además en «Lo último» como una noticia más (regla de Jose, 30 nov 2026). Si llevan `portada` salen en la apertura o las secundarias, con el vídeo en lugar de la foto.
 - Cuando Jose pasa una noticia suelta (un enlace, una captura), va de apertura (`portada: 1`) salvo que diga que quiere mantener la apertura: entonces va de secundaria (`portada: 2`). Una apertura nueva baja la anterior a «Lo último»; una secundaria nueva sustituye a la secundaria más antigua.
-- Al quitar el `portada` de una noticia, ponerle `"bajada": "AAAA-MM-DDTHH:MM"` (hora de Madrid en que se quita). Así entra la primera en «Lo último», también si es un tráiler, en lugar de colocarse por su fecha de publicación o irse a la columna de tráilers.
+- **«Lo último» va siempre por fecha de publicación** (regla de Jose). Una noticia que sale de la portada se coloca donde le toque por su `fecha`, nunca por delante de otras más nuevas. No hace falta añadir nada al quitar el `portada` (el campo `bajada` de noticias antiguas ya no se usa).
 - En tráilers el titular es solo el título de la película o serie entre comillas angulares.
 - `fecha` en hora de Madrid.
 
@@ -89,4 +89,4 @@ Salen de estos sitios, y de ninguno más:
 - Fotos de personas (actores, directores...): se pueden poner cuando Jose las pasa. Van con `imagen` y `credito_imagen`, con el crédito que él indique.
 - `imagen` y `credito_imagen` permiten poner a mano una foto concreta; solo si Jose la pasa o lo pide.
 
-- Regla de Jose para la portada: si no dice nada, las noticias nuevas entran en portada (secundarias, `portada: 2`) y las anteriores bajan a «Lo último» con su `bajada`. Si dice «a lo último», la noticia va sin `portada`.
+- Regla de Jose para la portada: si no dice nada, las noticias nuevas entran en portada (secundarias, `portada: 2`) y las anteriores bajan a «Lo último», ordenadas por fecha. Si dice «a lo último», la noticia va sin `portada`.

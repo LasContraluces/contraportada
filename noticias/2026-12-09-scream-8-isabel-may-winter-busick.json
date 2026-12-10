@@ -2,7 +2,6 @@
   "titulo": "«Scream 8» sigue adelante: vuelve Isabel May, dirigen los Winter y escribe Guy Busick",
   "seccion": "cine",
   "fecha": "2026-12-09T08:31",
-  "portada": 2,
   "entradilla": "Paramount y Spyglass ya tienen director para la octava entrega, la pareja de «V/H/S/99». Isabel May repetirá como hija de Sidney Prescott.",
   "cuerpo": [
     "«Scream 8» avanza en Spyglass y Paramount. Isabel May volverá a interpretar a la hija de Sidney Prescott, y la dirigirán Vanessa y Joseph Winter, los autores de «Deadstream» y del segmento «To Hell and Back» de «V/H/S/99». Guy Busick firma el guion.",
@@ -18,5 +17,6 @@
     }
   ],
   "imagen": "/imagenes/isabel-may.jpg",
-  "credito_imagen": "Getty Images"
+  "credito_imagen": "Getty Images",
+  "bajada": "2026-12-10T08:38"
 }

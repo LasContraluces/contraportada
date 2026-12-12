@@ -1,0 +1,23 @@
+{
+  "titulo": "El cine español bate su récord de taquilla en España con 133 millones",
+  "seccion": "taquilla",
+  "fecha": "2026-12-12T11:04",
+  "portada": 1,
+  "entradilla": "«La bola negra» y «Torrente presidente» empujan a las producciones españolas por encima de la marca de 2014, con diciembre todavía por delante.",
+  "cuerpo": [
+    "Las películas españolas han recaudado 133 millones de euros en los cines de España en lo que va de 2026. El máximo anterior eran los 131,9 millones de 2014. Frente a los 79 millones de 2025, la subida es del 68 %. Los datos son del ICAA y llegan hasta el primer fin de semana de diciembre.",
+    "En espectadores el récord aún no ha caído: van 19,4 millones de entradas, por los 22 millones de 2014.",
+    "«La bola negra», de Javier Calvo y Javier Ambrossi, lleva 41,4 millones y es la película más taquillera del año en España, por delante de «Spider-Man: Brand New Day» (39,4) y «La Odisea» (38,6). Le siguen entre las españolas «Torrente presidente», de Santiago Segura (28,1), «Tadeo Jones y la lámpara maravillosa» (8,1), «Aída y vuelta» (5) y «El ser querido», de Rodrigo Sorogoyen (4,5).",
+    "«La bola negra» es ya la tercera película española más taquillera en el país. Solo la superan «Ocho apellidos vascos» (55 millones) y «Lo imposible» (42,4). El cine español no pasaba de 100 millones desde 2018."
+  ],
+  "tmdb": "movie/1422041",
+  "imagen": "https://image.tmdb.org/t/p/w1280/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
+  "credito_imagen": "TMDB",
+  "pie_imagen": "Imagen de «La bola negra»",
+  "fuentes": [
+    {
+      "nombre": "Screen Daily",
+      "url": "https://www.screendaily.com/news/spanish-films-take-133m-at-local-box-office-in-2026-beating-previous-record/5223311.article"
+    }
+  ]
+}

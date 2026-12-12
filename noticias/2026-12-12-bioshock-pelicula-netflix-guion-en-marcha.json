@@ -1,0 +1,20 @@
+{
+  "titulo": "La película de «BioShock» avanza en Netflix con el guion en marcha",
+  "seccion": "cine",
+  "fecha": "2026-12-12T10:57",
+  "entradilla": "Rod Fergusson, responsable de la saga, asegura que lee versiones del guion y aporta notas al director, Francis Lawrence.",
+  "cuerpo": [
+    "La adaptación de «BioShock» sigue en desarrollo en Netflix, con Francis Lawrence («Los juegos del hambre») al frente. Fergusson ha explicado a Variety que están contentos con los avances y que lee guiones y da su opinión. Según se ha publicado, la película adaptará el primer juego.",
+    "El principal reto, dice, es que en el original el jugador es Jack, el protagonista, y la historia tiene que funcionar también para quien nunca lo ha jugado. Destaca que Lawrence conoce la saga y se preocupa por ella. No hay fecha: los anuncios dependen de Netflix.",
+    "Las declaraciones coinciden con la vuelta de los videojuegos tras más de una década. En The Game Awards se presentó «BioShock: Memento Mori», del estudio Lightkeeper (antes Cloud Chamber). Antes, en 2028, saldrá una versión rehecha desde cero del primer «BioShock», en colaboración con Certain Affinity."
+  ],
+  "tmdb": "movie/939072",
+  "imagen": "/imagenes/bioshock-memento.jpg",
+  "pie_imagen": "Imagen de «BioShock»",
+  "fuentes": [
+    {
+      "nombre": "Variety",
+      "url": "https://variety.com/2026/gaming/news/bioshock-memento-mori-details-netflix-movie-update-1236972412/"
+    }
+  ]
+}

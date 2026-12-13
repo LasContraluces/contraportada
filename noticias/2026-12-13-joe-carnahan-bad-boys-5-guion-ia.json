@@ -1,0 +1,25 @@
+{
+  "titulo": "Joe Carnahan escribió en tres semanas y media un guion de «Bad Boys 5» con ayuda de la IA",
+  "seccion": "cine",
+  "fecha": "2026-12-13T10:18",
+  "portada": 2,
+  "entradilla": "El guionista cuenta que usó Claude como documentalista, sin dejar que escribiera nada.",
+  "cuerpo": [
+    "Joe Carnahan ha escrito una versión del guion de «Bad Boys 5» en tres semanas y media, y atribuye buena parte de esa rapidez a la inteligencia artificial. Lo contó en el pódcast «The Bulwark Goes to Hollywood».",
+    "Usó Claude, de Anthropic, para resolver dudas concretas, como qué pistola tendría un multimillonario insoportable, y para comprobar si las tramas que plantea en el guion quedaban bien cerradas. «Mis reglas son: tú no escribes nada», explicó. Para él ha sido una ayuda muy valiosa como documentalista.",
+    "También reconoció el coste. Dijo que en efectos visuales ve hacer en tres semanas trabajos que antes llevaban tres meses, que eso está comprimiendo los equipos de los estudios y que habrá gente que pierda su medio de vida. Cree, aun así, que no hay vuelta atrás y que toca aprender a trabajar con la herramienta. Se puso del lado de David Fincher, criticado por usar IA en «The Further Mis-Adventures of Cliff Booth».",
+    "Carnahan, director de «The Rip», fue coguionista de «Bad Boys for Life» (2020). La quinta película de la saga que protagonizan Will Smith y Martin Lawrence no tiene todavía fecha ni reparto anunciado."
+  ],
+  "pie_imagen": "Imagen de «Bad Boys: Ride or Die»",
+  "fuentes": [
+    {
+      "nombre": "Deadline",
+      "url": "https://deadline.com/2026/12/joe-carnahan-ai-invaluable-writing-bad-boys-5-1237248992/"
+    },
+    {
+      "nombre": "Variety",
+      "url": "https://variety.com/2026/film/news/joe-carnahan-wrote-bad-boys-5-script-ai-1236973235/"
+    }
+  ],
+  "tmdb": "movie/573435"
+}

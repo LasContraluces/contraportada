@@ -1,12 +1,40 @@
 {
   "nota": "Fechas de estreno en Estados Unidos",
   "lista": [
-    {"dia": "7 dic", "titulo": "You, Me & Tuscany", "donde": "Netflix"},
-    {"dia": "8 dic", "titulo": "Only Murders in the Building, nueva temporada", "donde": "Hulu"},
-    {"dia": "10 dic", "titulo": "The Murder of JonBenét Ramsey", "donde": "Netflix"},
-    {"dia": "10 dic", "titulo": "Permafrost", "donde": "Netflix"},
-    {"dia": "11 dic", "titulo": "Bad Day", "donde": "Netflix"},
-    {"dia": "11 dic", "titulo": "The Odyssey y Project Hail Mary, reestreno", "donde": "cines IMAX"},
-    {"dia": "11 dic", "titulo": "George Michael: The Faith Tour", "donde": "cines"}
+    {
+      "dia": "16 dic",
+      "titulo": "Beast Games, temporada 3",
+      "donde": "Prime Video"
+    },
+    {
+      "dia": "17 dic",
+      "titulo": "Ted: The Animated Series",
+      "donde": "Peacock"
+    },
+    {
+      "dia": "17 dic",
+      "titulo": "Unaccustomed Earth",
+      "donde": "Netflix"
+    },
+    {
+      "dia": "18 dic",
+      "titulo": "Vengadores: Doomsday y Dune: Part Three",
+      "donde": "cines"
+    },
+    {
+      "dia": "18 dic",
+      "titulo": "Frisco King",
+      "donde": "Paramount+"
+    },
+    {
+      "dia": "18 dic",
+      "titulo": "Ray Gunn",
+      "donde": "Netflix"
+    },
+    {
+      "dia": "18 dic",
+      "titulo": "Coyote vs. Acme",
+      "donde": "Paramount+"
+    }
   ]
 }

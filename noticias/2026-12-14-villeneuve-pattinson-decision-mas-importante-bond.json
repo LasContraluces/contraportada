@@ -1,0 +1,27 @@
+{
+  "titulo": "Villeneuve dice que elegir a Robert Pattinson fue su decisión más importante para Bond",
+  "seccion": "cine",
+  "fecha": "2026-12-14T08:40",
+  "entradilla": "El director quiere hacer la película con la misma libertad que ha tenido en «Dune».",
+  "cuerpo": [
+    "En una entrevista con The Times, Denis Villeneuve cuenta que la elección de Pattinson como 007 llegó tras meses, si no un año, de búsqueda y reuniones, y que está muy contento con ella.",
+    "El canadiense explica que se sintió muy libre rodando «Dune» y que quiere trabajar en Bond sin presión. «Mi trabajo es solo hacer una gran película de Bond», asegura. También defiende que «Dune: Part Three» es tan personal como sus primeras películas.",
+    "Pattinson fue anunciado a principios de noviembre, después de que los cinco finalistas hicieran pruebas de cámara poco antes de Halloween. La directora de casting es Nina Gold y producen Amy Pascal y David Heyman."
+  ],
+  "imagen": "/imagenes/denis-villeneuve-bond.jpg",
+  "pie_imagen": "Denis Villeneuve",
+  "fuentes": [
+    {
+      "nombre": "Variety",
+      "url": "https://variety.com/2026/film/news/denis-villeneuve-why-direct-bond-robert-pattinson-1236973605/"
+    },
+    {
+      "nombre": "Deadline",
+      "url": "https://deadline.com/2026/12/denis-villeneuve-bond-most-important-decision-1237249288/"
+    },
+    {
+      "nombre": "The Times",
+      "url": "https://www.thetimes.com/culture/film/article/denis-villeneuve-interview-director-james-bond-007-dune-part-three-mbqqtlhsr"
+    }
+  ]
+}

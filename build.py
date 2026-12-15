@@ -292,6 +292,9 @@ def reparto_portada(noticias):
             break
         if n is not principal and n not in secundarias:
             secundarias.append(n)
+    for n in [n for n in secundarias if n.get("puesto")]:  # «puesto» fija a mano el lugar entre las secundarias
+        secundarias.remove(n)
+        secundarias.insert(n["puesto"] - 1, n)
     resto = [n for n in noticias if n is not principal and n not in secundarias]
     ultimas = sorted(resto, key=orden_ultimo, reverse=True)[:EN_PORTADA]
     return principal, secundarias, ultimas

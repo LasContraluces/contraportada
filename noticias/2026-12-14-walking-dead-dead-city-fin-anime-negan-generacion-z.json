@@ -2,7 +2,6 @@
   "titulo": "AMC cierra «The Walking Dead: Dead City» y prepara tres series nuevas: un anime en Tokio, una de Negan en solitario y otra con una nueva generación",
   "seccion": "series",
   "fecha": "2026-12-14T19:28",
-  "portada": 2,
   "entradilla": "«Dead City» no tendrá cuarta temporada. AMC ya produce en Japón un anime de dos temporadas y desarrolla otras dos series: una con Jeffrey Dean Morgan como único protagonista y otra ambientada entre 16 y 18 años después del brote.",
   "resumen": "No habrá cuarta temporada de «Dead City». A cambio llegan un anime en Tokio, una serie de Negan en solitario y otra con personajes nacidos tras el brote.",
   "cuerpo": [
@@ -16,6 +15,9 @@
   "tmdb": "tv/194583",
   "pie_imagen": "Imagen de «The Walking Dead: Dead City»",
   "fuentes": [
-    {"nombre": "Deadline", "url": "https://deadline.com/2026/12/the-walking-dead-dead-city-canceled-anime-negan-genz-series-1237248891/"}
+    {
+      "nombre": "Deadline",
+      "url": "https://deadline.com/2026/12/the-walking-dead-dead-city-canceled-anime-negan-genz-series-1237248891/"
+    }
   ]
 }

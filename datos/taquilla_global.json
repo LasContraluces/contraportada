@@ -1,11 +1,11 @@
 {
-  "periodo": "Fin de semana del 4 al 6 de diciembre, estimaciones en millones de dólares",
-  "fuente": "Deadline",
+  "periodo": "Fin de semana del 11 al 13 de diciembre, estimaciones en millones de dólares",
+  "fuente": "Screen Daily",
   "lista": [
-    {"titulo": "Los juegos del hambre: Amanecer en la cosecha", "cifra": "50,1"},
-    {"titulo": "Hexed", "cifra": "22,4"},
-    {"titulo": "Focker In-Law", "cifra": "19,5"},
-    {"titulo": "Violent Night 2", "cifra": "11,6"},
-    {"titulo": "Spider-Man: Brand New Day", "cifra": "9"}
+    {"titulo": "Los juegos del hambre: Amanecer en la cosecha", "cifra": "28,2"},
+    {"titulo": "Hexed", "cifra": "16"},
+    {"titulo": "Año cero: El nacimiento de Cristo", "cifra": "14,2"},
+    {"titulo": "Focker In-Law", "cifra": "13,4"},
+    {"titulo": "Ebenezer", "cifra": "9,8"}
   ]
 }

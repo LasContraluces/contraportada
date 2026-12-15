@@ -1,0 +1,312 @@
+{
+  "titulo": "«La bola negra» iguala el récord de los Goya con 20 nominaciones",
+  "seccion": "cine",
+  "fecha": "2026-12-15T12:04",
+  "portada": 1,
+  "entradilla": "La película de Los Javis empata con «El buen patrón». «El ser querido» suma 14 y las dos competirán por el Goya a mejor película con «5 minutos más», «El director» y «Tres adioses».",
+  "cuerpo": [
+    "La Academia de Cine ha anunciado este martes las nominaciones de la 41.ª edición de los Premios Goya. «La bola negra», de Javier Ambrossi y Javier Calvo, tiene 20 y está presente en 17 de las 28 categorías. Hasta ahora solo «El buen patrón», de Fernando León de Aranoa, había llegado a esa cifra. Aquella ganó seis premios.",
+    "A mejor película optan «5 minutos más», «El director», «El ser querido», «La bola negra» y «Tres adioses». «Amarga Navidad» se queda fuera de esa categoría, aunque es la tercera más nominada, con nueve, y Pedro Almodóvar sí está en dirección y guion adaptado. Sus rivales en dirección son Javier Ruiz Caldera («5 minutos más»), Rodrigo Sorogoyen («El ser querido»), Ambrossi y Calvo, e Isabel Coixet («Tres adioses»).",
+    "Siete de las nominaciones de «La bola negra» son para su reparto: Carlos González y Miguel Bernardeau como actores de reparto, Penélope Cruz y Lola Dueñas como actrices de reparto, Guitarricadelafuente y Milo Quifes como actores revelación y Yenesi como actriz revelación. Guitarricadelafuente opta también a mejor canción por «La nieve», que firma con Lucas Durán y Raül Refree.",
+    "«El ser querido» tiene 14, entre ellas las de Javier Bardem y Victoria Luengo como protagonistas y la de Raúl Arévalo como actor de reparto. Bardem se enfrenta a Álvaro Cervantes («Balandrau, viento salvaje»), David Verdaguer («El director»), Eduard Fernández («El mal padre») y Alberto San Juan («La luz»). En actriz protagonista, Luengo compite con Bárbara Lennie («Amarga Navidad»), Carmen Maura («Calle Málaga»), Marina Salas («Esta soledad») y Aina Clotet («Viva»). Clotet está además nominada a mejor dirección novel por la misma película.",
+    "Por detrás quedan «5 minutos más», con siete; «Sacamantecas», con seis, todas técnicas, y «Yo no moriré de amor», con cinco. Dos de estas últimas son para Marta Matute, en dirección novel y guion original. «Hamnet», «Fatherland», «Fjord», «Coward» y «Rose» son las candidatas a mejor película europea.",
+    "Irene Escolar y Ricardo Gómez han leído las candidaturas en la sede de la Academia. La gala será el 6 de febrero de 2027 en el Navarra Arena de Pamplona, presentada por Carmen Machi, con guion de Félix Sabroso y dirección de Ángel Custodio y Tinet Rubira."
+  ],
+  "video": "HZ73qkaJJMs",
+  "pie_imagen": "Lectura de las nominaciones de los Premios Goya 2027",
+  "fuentes": [
+    {
+      "nombre": "Premios Goya",
+      "url": "https://www.premiosgoya.com/41-edicion/articulos/ver/nominados-y-nominadas-a-los-41-premios-goya/"
+    },
+    {
+      "nombre": "Listado oficial de nominaciones",
+      "url": "https://www.premiosgoya.com/pdfs/listado-de-nominaciones-premios-goya-2027/"
+    }
+  ],
+  "lista": {
+    "titulo": "Todos los nominados",
+    "categorias": [
+      {
+        "categoria": "Mejor película",
+        "nominados": [
+          "«5 minutos más»",
+          "«El director»",
+          "«El ser querido»",
+          "«La bola negra»",
+          "«Tres adioses»"
+        ]
+      },
+      {
+        "categoria": "Mejor dirección",
+        "nominados": [
+          "Javier Ruiz Caldera, «5 minutos más»",
+          "Pedro Almodóvar, «Amarga Navidad»",
+          "Rodrigo Sorogoyen, «El ser querido»",
+          "Javier Ambrossi y Javier Calvo, «La bola negra»",
+          "Isabel Coixet, «Tres adioses»"
+        ]
+      },
+      {
+        "categoria": "Mejor dirección novel",
+        "nominados": [
+          "Laura García Alonso, «Corredora»",
+          "Javier Giner, «Esta soledad»",
+          "Ian de la Rosa, «Iván & Hadoum»",
+          "Aina Clotet, «Viva»",
+          "Marta Matute, «Yo no moriré de amor»"
+        ]
+      },
+      {
+        "categoria": "Mejor guion original",
+        "nominados": [
+          "Berto Romero, «5 minutos más»",
+          "Borja Cobeaga y Víctor García León, «Altas capacidades»",
+          "Isabel Peña y Rodrigo Sorogoyen, «El ser querido»",
+          "Fernando Franco, «La luz»",
+          "Marta Matute, «Yo no moriré de amor»"
+        ]
+      },
+      {
+        "categoria": "Mejor guion adaptado",
+        "nominados": [
+          "Paco León y Fer Pérez, «Aída y vuelta»",
+          "Pedro Almodóvar, «Amarga Navidad»",
+          "Michel Gaztambide y Alejandro Hernández, «El director»",
+          "Javier Ambrossi, Javier Calvo y Alberto Conejero, «La bola negra»",
+          "Isabel Coixet y Enrico Audenino, «Tres adioses»"
+        ]
+      },
+      {
+        "categoria": "Mejor actor protagonista",
+        "nominados": [
+          "Álvaro Cervantes, «Balandrau, viento salvaje»",
+          "David Verdaguer, «El director»",
+          "Eduard Fernández, «El mal padre»",
+          "Javier Bardem, «El ser querido»",
+          "Alberto San Juan, «La luz»"
+        ]
+      },
+      {
+        "categoria": "Mejor actriz protagonista",
+        "nominados": [
+          "Bárbara Lennie, «Amarga Navidad»",
+          "Carmen Maura, «Calle Málaga»",
+          "Victoria Luengo, «El ser querido»",
+          "Marina Salas, «Esta soledad»",
+          "Aina Clotet, «Viva»"
+        ]
+      },
+      {
+        "categoria": "Mejor actor de reparto",
+        "nominados": [
+          "Javier Cámara, «5 minutos más»",
+          "Juan Diego Botto, «Altas capacidades»",
+          "Raúl Arévalo, «El ser querido»",
+          "Carlos González, «La bola negra»",
+          "Miguel Bernardeau, «La bola negra»"
+        ]
+      },
+      {
+        "categoria": "Mejor actriz de reparto",
+        "nominados": [
+          "Aitana Sánchez-Gijón, «Amarga Navidad»",
+          "Lola Dueñas, «La bola negra»",
+          "Penélope Cruz, «La bola negra»",
+          "Adelfa Calvo, «Ruega por nosotras»",
+          "Sonia Almarcha, «Yo no moriré de amor»"
+        ]
+      },
+      {
+        "categoria": "Mejor actor revelación",
+        "nominados": [
+          "Silver Chicón, «Iván & Hadoum»",
+          "Guitarricadelafuente, «La bola negra»",
+          "Milo Quifes, «La bola negra»",
+          "Marc Soler, «Viva»",
+          "Guillermo Benet, «Yo no moriré de amor»"
+        ]
+      },
+      {
+        "categoria": "Mejor actriz revelación",
+        "nominados": [
+          "Alba Sáez, «Corredora»",
+          "Meritxell Calvo, «El mal padre»",
+          "Yenesi, «La bola negra»",
+          "Manuela Calle, «Ruega por nosotras»",
+          "Júlia Mascort, «Yo no moriré de amor»"
+        ]
+      },
+      {
+        "categoria": "Mejor música original",
+        "nominados": [
+          "Alberto Iglesias, «Amarga Navidad»",
+          "Arnau Bataller, «Balandrau, viento salvaje»",
+          "Francisco Cuadrado, «El pezón de Elena»",
+          "Raül Refree, «La bola negra»",
+          "Zacarías M. de la Riva, «Tadeo Jones y la lámpara maravillosa»"
+        ]
+      },
+      {
+        "categoria": "Mejor canción original",
+        "nominados": [
+          "«Canto de los que quedan», de Alicia Morote, «Arriba Tutto»",
+          "«El lugar de tus recuerdos», de Adriana Moragues y Francisco Cuadrado, «El pezón de Elena»",
+          "«La nieve», de Lucas Durán, Raül Refree y Guitarricadelafuente, «La bola negra»",
+          "«El primer beso», de Silvia Pérez Cruz, «La vida es Verdi»",
+          "«Let It Happen», de Sergio de la Puente y Ana Franco, «Todo lo que nunca fuimos»"
+        ]
+      },
+      {
+        "categoria": "Mejor dirección de producción",
+        "nominados": [
+          "César Pardiñas, «Amarga Navidad»",
+          "Laia Gómez, «Cronos»",
+          "Belén Sánchez Peinado, «El ser querido»",
+          "Mariano Piñeiro, «La bola negra»",
+          "Guadalupe Balaguer Trelles, «Sacamantecas»"
+        ]
+      },
+      {
+        "categoria": "Mejor dirección de fotografía",
+        "nominados": [
+          "Pau Esteve Birba, «Amarga Navidad»",
+          "Javier Salmones, «Caminando con el diablo»",
+          "Álex de Pablo, «El ser querido»",
+          "Gris Jordana, «La bola negra»",
+          "Kenneth Oribe, «Sacamantecas»"
+        ]
+      },
+      {
+        "categoria": "Mejor montaje",
+        "nominados": [
+          "Alberto de Toro, «5 minutos más»",
+          "Ana Álvarez-Ossorio, «Aída y vuelta»",
+          "Alberto del Campo, «El ser querido»",
+          "Alberto Gutiérrez, «La bola negra»",
+          "Miguel Doblado, «La luz»"
+        ]
+      },
+      {
+        "categoria": "Mejor dirección de arte",
+        "nominados": [
+          "Antxón Gómez, «Amarga Navidad»",
+          "Antón Laguna, «Arriba Tutto»",
+          "José Tirado, «El ser querido»",
+          "Roger Bellés, «La bola negra»",
+          "Lita Echeverría, «Sacamantecas»"
+        ]
+      },
+      {
+        "categoria": "Mejor diseño de vestuario",
+        "nominados": [
+          "Tatiana Hernández, «Arriba Tutto»",
+          "Saioa Lara, «El ser querido»",
+          "Ana López Cobos, «La bola negra»",
+          "Cristina Rodríguez, «Pioneras. Solo querían jugar»",
+          "Elixabet Nuñez, «Sacamantecas»"
+        ]
+      },
+      {
+        "categoria": "Mejor maquillaje y peluquería",
+        "nominados": [
+          "Eli Adánez y Paco Rodríguez Frías, «Arriba Tutto»",
+          "Irene Pedrosa, Jesús Gil y Antonio Naranjo, «El ser querido»",
+          "Mariló Osuna, Pablo Morillas y Pedro de Diego, «La bola negra»",
+          "Sarai Rodríguez, Noé Montes y Óscar del Monte, «Ruega por nosotras»",
+          "Yolanda Piña y Félix Terrero, «Sacamantecas»"
+        ]
+      },
+      {
+        "categoria": "Mejor sonido",
+        "nominados": [
+          "Isaac Bonfill, Oriol Tarragó y Yasmina Praderas, «5 minutos más»",
+          "Sergio Bürmann, Laia Picón y Valeria Arcieri, «Amarga Navidad»",
+          "Mar González, Francesco Lucarelli y Nacho Royo-Villanova, «Cada día nace un listo»",
+          "Aitor Berenguer, Fabiola Ordoyo y Yasmina Praderas, «El ser querido»",
+          "Rodrigo Madrigal, Alejandro López, Anna Harrington y Mayte Cabrera Cazorla, «La bola negra»"
+        ]
+      },
+      {
+        "categoria": "Mejores efectos especiales",
+        "nominados": [
+          "Pep Claret y Laura Pedro, «5 minutos más»",
+          "Javier Jal, Pau Costa, Bernat Aragonés y Sergio Ochoa, «Balandrau, viento salvaje»",
+          "Ana Rubio, «El ser querido»",
+          "Pau Costa y Laura Pedro, «La bola negra»",
+          "Jon Serrano, Mariano García Marty, Amparo Martínez Barco y Juan Ventura, «Sacamantecas»"
+        ]
+      },
+      {
+        "categoria": "Mejor película de animación",
+        "nominados": [
+          "«Evolution»",
+          "«Jasmine & Jambo»",
+          "«La violinista»",
+          "«Tadeo Jones y la lámpara maravillosa»",
+          "«Winnipeg, el barco de la esperanza»"
+        ]
+      },
+      {
+        "categoria": "Mejor película documental",
+        "nominados": [
+          "«Anguita. El hombre de los tres siglos»",
+          "«Carlos Saura. Ese niño de la fotografía»",
+          "«Historias del buen valle»",
+          "«Jaleos»",
+          "«La pietà»"
+        ]
+      },
+      {
+        "categoria": "Mejor película iberoamericana",
+        "nominados": [
+          "«Bajo el mismo sol»",
+          "«Hangar rojo»",
+          "«La virgen de la Tosquera»",
+          "«Moscas»",
+          "«Narciso»"
+        ]
+      },
+      {
+        "categoria": "Mejor película europea",
+        "nominados": [
+          "«Coward»",
+          "«Fatherland»",
+          "«Fjord»",
+          "«Hamnet»",
+          "«Rose»"
+        ]
+      },
+      {
+        "categoria": "Mejor cortometraje de ficción",
+        "nominados": [
+          "«Cara de cona»",
+          "«In Memoriam»",
+          "«Ser un hombre»",
+          "«Talk Me»",
+          "«Una vocal»"
+        ]
+      },
+      {
+        "categoria": "Mejor cortometraje documental",
+        "nominados": [
+          "«Abril, hoy no es invierno»",
+          "«Crónica del cansancio»",
+          "«Deprisa deprisa»",
+          "«Geratzen den hori (Lo que queda)»",
+          "«No als poalets»"
+        ]
+      },
+      {
+        "categoria": "Mejor cortometraje de animación",
+        "nominados": [
+          "«El Cuerpo de Cristo»",
+          "«El fantasma de la quinta»",
+          "«Pinchu es así»",
+          "«Pobre Marciano»",
+          "«Porque hoy es sábado»"
+        ]
+      }
+    ]
+  }
+}

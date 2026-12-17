@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://contraportada.lascontraluces.com/sitemap.xml

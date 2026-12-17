@@ -2,7 +2,7 @@
 """Genera La Contraportada a partir de noticias/*.json y datos/*.json.
 
 Uso: python3 build.py
-Salida: index.html, una página por sección, noticia/<slug>.html, feed.xml y el buscador (buscar.html, buscar.json).
+Salida: index.html, una página por sección, noticia/<slug>.html, feed.xml, sitemap.xml, robots.txt y el buscador (buscar.html, buscar.json).
 No necesita nada más que Python 3.
 """
 import json
@@ -13,6 +13,7 @@ import urllib.request
 from datetime import datetime
 from html import escape as e
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 RAIZ = Path(__file__).parent
 URL = "https://contraportada.lascontraluces.com"
@@ -129,11 +130,30 @@ def foto(n, enlazar=True):
     return f'<div class="foto">{img}</div>'
 
 
-def pagina(titulo, descripcion, cuerpo, activa="", ruta="/", hoy=None, imagen=None):
-    """imagen: la foto que sale al compartir el enlace en redes. Sin ella, la tarjeta genérica."""
+def fecha_iso(dt):
+    """Fecha con la zona horaria de Madrid, como la piden los buscadores."""
+    return dt.replace(tzinfo=ZoneInfo("Europe/Madrid")).isoformat()
+
+
+def datos_articulo(n, imagen):
+    """Datos estructurados (schema.org) para que Google reconozca la página como noticia."""
+    medio = {"@type": "Organization", "name": "La Contraportada", "url": f"{URL}/",
+             "logo": {"@type": "ImageObject", "url": f"{URL}/icono-512.png"}}
+    datos = {"@context": "https://schema.org", "@type": "NewsArticle",
+             "headline": n["titulo"], "description": n["entradilla"], "image": [imagen],
+             "datePublished": fecha_iso(n["dt"]), "inLanguage": "es",
+             "mainEntityOfPage": enlace_completo(n), "author": medio, "publisher": medio}
+    texto = json.dumps(datos, ensure_ascii=False).replace("<", "\\u003c")
+    return f'\n<script type="application/ld+json">{texto}</script>'
+
+
+def pagina(titulo, descripcion, cuerpo, activa="", ruta="/", hoy=None, imagen=None, articulo=None):
+    """imagen: la foto que sale al compartir el enlace en redes. Sin ella, la tarjeta genérica.
+    articulo: la noticia, si la página es de una noticia. Añade los datos que leen los buscadores."""
     imagen = imagen or f"{URL}/compartir.jpg"
     if imagen.startswith("/"):  # las redes necesitan la URL completa
         imagen = URL + imagen
+    datos = datos_articulo(articulo, imagen) if articulo else ""
     barra = [f'<a href="/" class="{"activa" if activa == "portada" else ""}">Portada</a>']
     for clave in ["cine", "series", "plataformas", "trailers", "taquilla", "fichajes"]:
         clases = " ".join(c for c in [clave if clave in ("cine", "series") else "", "activa" if activa == clave else ""] if c)
@@ -146,7 +166,7 @@ def pagina(titulo, descripcion, cuerpo, activa="", ruta="/", hoy=None, imagen=No
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{e(titulo)}</title>
 <meta name="description" content="{e(descripcion)}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="{"article" if articulo else "website"}">
 <meta property="og:site_name" content="La Contraportada">
 <meta property="og:title" content="{e(titulo)}">
 <meta property="og:description" content="{e(descripcion)}">
@@ -164,7 +184,7 @@ def pagina(titulo, descripcion, cuerpo, activa="", ruta="/", hoy=None, imagen=No
 <link rel="alternate" type="application/rss+xml" title="La Contraportada" href="{URL}/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="/estilos.css">
+<link rel="stylesheet" href="/estilos.css">{datos}
 </head>
 <body>
 <div class="franja"><div class="ancho">
@@ -439,7 +459,7 @@ def pagina_noticia(n, noticias, hoy):
 <div class="rejilla">{"".join(tarjeta(o) for o in otras)}</div>
 </section>"""
     return pagina(f"{n['titulo']} — La Contraportada", n["entradilla"], cuerpo, n["seccion"], enlace(n), hoy,
-                  imagen_de(n)[0])
+                  imagen_de(n)[0], articulo=n)
 
 
 def pagina_buscar(hoy):
@@ -473,6 +493,19 @@ def feed(noticias):
 """
 
 
+def sitemap(noticias):
+    """Todas las páginas que debe conocer Google: portada, secciones y noticias propias."""
+    ultima = {c: next((n["dt"] for n in noticias if n["seccion"] == c), None) for c in SECCIONES}
+    rutas = [("/", noticias[0]["dt"])] if noticias else []
+    rutas += [(f"/{c}.html", dt) for c, dt in ultima.items() if dt]
+    rutas += [(enlace(n), n["dt"]) for n in noticias if not n.get("enlace")]
+    urls = "".join(f"<url><loc>{e(URL + r)}</loc><lastmod>{fecha_iso(dt)}</lastmod></url>\n" for r, dt in rutas)
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{urls}</urlset>
+"""
+
+
 def main():
     noticias = cargar_noticias()
     hoy = noticias[0]["dt"] if noticias else datetime.now()
@@ -500,6 +533,8 @@ def main():
             continue
         (salida / f"{n['slug']}.html").write_text(pagina_noticia(n, noticias, hoy), encoding="utf-8")
     (RAIZ / "feed.xml").write_text(feed(noticias), encoding="utf-8")
+    (RAIZ / "sitemap.xml").write_text(sitemap(noticias), encoding="utf-8")
+    (RAIZ / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {URL}/sitemap.xml\n", encoding="utf-8")
     (RAIZ / "buscar.html").write_text(pagina_buscar(hoy), encoding="utf-8")
     (RAIZ / "buscar.json").write_text(indice(noticias), encoding="utf-8")
     print(f"{len(noticias)} noticias, {len(SECCIONES)} secciones")

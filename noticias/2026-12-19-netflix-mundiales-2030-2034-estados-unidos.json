@@ -1,0 +1,27 @@
+{
+  "titulo": "Netflix emitirá en exclusiva en EE. UU. los Mundiales de 2030 y 2034",
+  "seccion": "plataformas",
+  "fecha": "2026-12-19T09:30",
+  "portada": 2,
+  "puesto": 1,
+  "entradilla": "El acuerdo con la FIFA, de entre 3.500 y 4.000 millones de dólares según Screen, saca el torneo de la televisión en abierto en el país. El de 2030 se juega en España, Portugal y Marruecos.",
+  "cuerpo": [
+    "Netflix retransmitirá en EE. UU. y Puerto Rico los 104 partidos de cada uno de los Mundiales masculinos de 2030 y 2034, en todos sus planes. Se llevó los derechos frente a una oferta de Fox, que emitió los dos últimos. La cifra no es oficial: Screen habla de entre 3.500 y 4.000 millones de dólares, y The Hollywood Reporter, de unos 4.000.",
+    "El Mundial de 2030 se juega en España, Portugal y Marruecos, con partidos del centenario en Argentina, Paraguay y Uruguay. El de 2034 será en Arabia Saudí, el primero con un solo país anfitrión y 48 selecciones.",
+    "Habrá doble retransmisión, en inglés y en español, con previas, descansos y resúmenes, además de programas propios sobre jugadores, equipos y culturas.",
+    "Tras las críticas de políticos, comentaristas y empresas como Fox, Netflix y la FIFA se comprometen a dar acceso gratuito a «watch parties» presenciales, organizadas con asociaciones locales y con locales como bares y restaurantes. No hay planes de llevar los partidos a la televisión en abierto, al menos por ahora.",
+    "Netflix ya tenía los Mundiales femeninos de 2027, en Brasil, y de 2031, en EE. UU., México, Costa Rica y Jamaica. Es el primer gran acuerdo de Peter Rice desde que llegó a la plataforma como director de contenidos. Gianni Infantino, presidente de la FIFA, calificó de «sobresaliente» la propuesta de Netflix. La plataforma ya emite partidos de la NFL y la MLB, lucha libre de la WWE y combates de boxeo."
+  ],
+  "imagen": "/imagenes/netflix-mundial-2030-2034.jpg",
+  "pie_imagen": "Logotipo de Netflix",
+  "fuentes": [
+    {
+      "nombre": "Screen Daily",
+      "url": "https://www.screendaily.com/news/netflix-closes-exclusive-deal-to-stream-2030-2034-world-cups-in-us/5223528.article"
+    },
+    {
+      "nombre": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/netflix-pledges-free-access-world-cup-watch-parties-deal-1236779521/"
+    }
+  ]
+}

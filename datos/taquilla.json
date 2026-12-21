@@ -1,26 +1,26 @@
 {
-  "periodo": "Fin de semana del 11 al 13 de diciembre, estimaciones en millones de dólares",
-  "fuente": "Deadline, The Hollywood Reporter",
+  "periodo": "Fin de semana del 18 al 20 de diciembre, estimaciones en millones de dólares",
+  "fuente": "Box Office Mojo",
   "lista": [
     {
-      "titulo": "Año cero: El nacimiento de Cristo",
-      "cifra": "14"
+      "titulo": "Avengers: Doomsday",
+      "cifra": "365"
+    },
+    {
+      "titulo": "Dune: Part Three",
+      "cifra": "78"
     },
     {
       "titulo": "Los juegos del hambre: Amanecer en la cosecha",
-      "cifra": "13,2"
-    },
-    {
-      "titulo": "Focker In-Law",
       "cifra": "6"
     },
     {
-      "titulo": "Hexed",
-      "cifra": "4,5"
+      "titulo": "Año cero: El nacimiento de Cristo",
+      "cifra": "3,2"
     },
     {
-      "titulo": "Ebenezer",
-      "cifra": "3,6"
+      "titulo": "Focker In-Law",
+      "cifra": "2,7"
     }
   ]
 }

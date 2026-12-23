@@ -2,7 +2,6 @@
   "titulo": "«The Legend of Zelda»",
   "seccion": "trailers",
   "fecha": "2026-12-22T15:17",
-  "portada": 2,
   "entradilla": "Nintendo ha estrenado el primer tráiler de la película de imagen real y ha confirmado que Uli Latukefu es Ganondorf, Dichen Lachman es Impa y Sam Neill, el rey de Hyrule. Llega a los cines el 30 de abril de 2027.",
   "cuerpo": [
     "Nintendo ha enseñado este martes, en un Nintendo Direct dedicado a la película, el primer tráiler de «The Legend of Zelda». Dura dos minutos y cuarto. Link (Benjamin Evan Ainsworth) aparece con espada y escudo, y Zelda (Bo Bragason), tirando con arco. Una voz avisa de que «un gran mal» surge de las profundidades y recuerda la leyenda de la Trifuerza y sus tres virtudes: sabiduría, poder y valor.",
@@ -31,6 +30,5 @@
       "nombre": "Nintendo Life",
       "url": "https://nintendolife.com/news/2026/04/the-legend-of-zelda-live-action-movie-has-officially-wrapped-filming"
     }
-  ],
-  "puesto": 1
+  ]
 }

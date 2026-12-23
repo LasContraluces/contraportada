@@ -1,0 +1,20 @@
+{
+  "titulo": "Vue, la cadena de cines europea, estudia una oferta de 1.500 millones de libras",
+  "seccion": "industria",
+  "fecha": "2026-12-23T07:50",
+  "entradilla": "El inversor Elliott Advisors estaría entre los interesados, según Sky News, en un año de taquilla récord.",
+  "cuerpo": [
+    "Vue, una de las mayores cadenas de cines del mundo, está a la venta. Según informó Sky News, Elliott Advisors, un inversor estadounidense, ha hablado con la compañía sobre una oferta de 1.500 millones de libras (unos 1.920 millones de dólares). Ni Vue ni Elliott comentan.",
+    "Vue tiene 1.949 pantallas en 218 cines de ocho países europeos. Su rival, Odeon, tiene 2.500 pantallas en 280 cines y es la líder en Europa. Sus propietarios contrataron a Rothschild en mayo para estudiar una venta o una salida a bolsa, y el plazo de ofertas terminó la semana pasada. Entre los accionistas están Barings, Farallon Capital, Invesco y Crossocean.",
+    "Su fundador y consejero delegado, Tim Richards, dijo a The Times que hay un escenario con un inversor menor, otro con salida a bolsa y otro en el que siguen como están. Vue se acerca a los 1.000 millones de libras de ingresos en el año que acaba en noviembre, y diciembre subirá la cifra.",
+    "La compañía dice que el pasado fin de semana fue el mayor de su historia. «Avengers: Doomsday» tiene las mayores ventas anticipadas de Vue, un 65 % más que «Spider-Man: No Way Home», y el miércoles de su estreno fue el mejor miércoles de siempre. Hubo más de 4.000 sesiones agotadas el fin de semana y 2.000 solo ese miércoles. Catorce cines abrirán por primera vez el día de Navidad."
+  ],
+  "imagen": "/imagenes/vue-cine-doomsday.jpg",
+  "pie_imagen": "Un cine Vue con un cartel de «Avengers: Doomsday»",
+  "fuentes": [
+    {
+      "nombre": "Variety",
+      "url": "https://variety.com/2026/film/global/vue-bid-box-office-surges-1236982402/"
+    }
+  ]
+}

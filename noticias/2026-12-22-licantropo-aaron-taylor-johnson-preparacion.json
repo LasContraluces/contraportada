@@ -15,10 +15,26 @@
   "video": "2TAEFmeMynM",
   "pie_imagen": "Imagen de «Licántropo»",
   "fuentes": [
-    {"nombre": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/movies/movie-news/aaron-taylor-johnson-werwulf-preparation-diet-silence-1236780760/"},
-    {"nombre": "Entertainment Weekly", "url": "https://ew.com/aaron-taylor-johnson-details-extreme-diet-vow-of-silence-during-werwulf-shoot-12390653"},
-    {"nombre": "The Hollywood Reporter (estreno en Los Ángeles)", "url": "https://www.hollywoodreporter.com/movies/movie-news/robert-eggers-werwulf-darkest-film-sick-to-their-stomachs-1236773653/"},
-    {"nombre": "Den of Geek", "url": "https://www.denofgeek.com/movies/werwulf-exclusive-look-robert-eggers-career/"},
-    {"nombre": "Universal Pictures España", "url": "https://x.com/Universal_Spain/status/2135337056880796081"}
-  ]
+    {
+      "nombre": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/aaron-taylor-johnson-werwulf-preparation-diet-silence-1236780760/"
+    },
+    {
+      "nombre": "Entertainment Weekly",
+      "url": "https://ew.com/aaron-taylor-johnson-details-extreme-diet-vow-of-silence-during-werwulf-shoot-12390653"
+    },
+    {
+      "nombre": "The Hollywood Reporter (estreno en Los Ángeles)",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/robert-eggers-werwulf-darkest-film-sick-to-their-stomachs-1236773653/"
+    },
+    {
+      "nombre": "Den of Geek",
+      "url": "https://www.denofgeek.com/movies/werwulf-exclusive-look-robert-eggers-career/"
+    },
+    {
+      "nombre": "Universal Pictures España",
+      "url": "https://x.com/Universal_Spain/status/2135337056880796081"
+    }
+  ],
+  "puesto": 3
 }

@@ -1,0 +1,26 @@
+{
+  "titulo": "Apple TV cancela «Sugar», «Dark Matter», «Brothers» y «Star City» sin anunciarlo",
+  "seccion": "series",
+  "portada": 1,
+  "entradilla": "Según Deadline, Apple no ha comunicado la cancelación de las cuatro series.",
+  "cuerpo": [
+    "Apple TV ha cancelado cuatro series, según recoge Deadline en su repaso a las cancelaciones silenciosas de las plataformas en 2026. Ni Apple ni los equipos de las series lo han anunciado, y algunas decisiones se tomaron hace meses.",
+    "«Sugar», el neo-noir con Colin Farrell como detective, no tendrá tercera temporada. La segunda, con Tony Dalton, Laura Donnelly y Shea Whigham en el reparto, no tuvo la respuesta de la primera.",
+    "«Dark Matter», la serie de ciencia ficción con Joel Edgerton y Jennifer Connelly, termina tras dos temporadas.",
+    "«Brothers», la comedia en la que Matthew McConaughey y Woody Harrelson interpretan versiones de sí mismos, no continúa.",
+    "«Star City», la serie derivada de «For All Mankind», también queda cancelada."
+  ],
+  "imagen": "/imagenes/apple-sugar.jpg",
+  "pie_imagen": "Imagen de «Sugar»",
+  "fuentes": [
+    {
+      "nombre": "Deadline",
+      "url": "https://deadline.com/lists/streaming-series-quiet-cancelations-trend-explained-2026"
+    },
+    {
+      "nombre": "Screen Rant",
+      "url": "https://screenrant.com/apple-tv-cancellations-sugar-dark-matter-brothers-star-city-report/"
+    }
+  ],
+  "fecha": "2026-12-24T19:10"
+}

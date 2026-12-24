@@ -1,7 +1,7 @@
 {
   "titulo": "Warner Bros. tendrá una nueva película de M. Night Shyamalan en otoño de 2028 y deja sin fecha «Animal Friends»",
   "seccion": "industria",
-  "portada": 1,
+  "portada": 2,
   "entradilla": "Warner Bros. ha movido varias fechas de estreno de sus sellos. Entra una película sin título de Shyamalan para otoño de 2028 y sale del calendario la comedia de Ryan Reynolds.",
   "cuerpo": [
     "Warner Bros. Pictures anunció el miércoles que estrenará una nueva película de M. Night Shyamalan en otoño de 2028. De momento hay pocos detalles: no tiene título. Llegará después de «Remain», el thriller romántico con Jake Gyllenhaal y Phoebe Dynevor basado en el libro que Shyamalan escribió junto a Nicholas Sparks, que se estrena el 5 de febrero.",
@@ -20,5 +20,6 @@
       "url": "https://variety.com/2026/film/news/the-revenge-of-la-llorona-release-date-m-night-shyamalan-1236983961/"
     }
   ],
-  "fecha": "2026-12-24T00:55"
+  "fecha": "2026-12-24T00:55",
+  "puesto": 1
 }

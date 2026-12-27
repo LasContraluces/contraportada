@@ -1,7 +1,7 @@
 {
   "titulo": "Apple TV cancela «Sugar», «Dark Matter», «Brothers» y «Star City» sin anunciarlo",
   "seccion": "series",
-  "portada": 1,
+  "portada": 2,
   "entradilla": "Según Deadline, Apple no ha comunicado la cancelación de las cuatro series.",
   "cuerpo": [
     "Apple TV ha cancelado cuatro series, según recoge Deadline en su repaso a las cancelaciones silenciosas de las plataformas en 2026. Ni Apple ni los equipos de las series lo han anunciado, y algunas decisiones se tomaron hace meses.",
@@ -22,5 +22,6 @@
       "url": "https://screenrant.com/apple-tv-cancellations-sugar-dark-matter-brothers-star-city-report/"
     }
   ],
-  "fecha": "2026-12-24T19:10"
+  "fecha": "2026-12-24T19:10",
+  "puesto": 1
 }

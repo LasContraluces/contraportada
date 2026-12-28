@@ -1,30 +1,35 @@
 {
-  "nota": "Fechas de estreno en Estados Unidos",
+  "nota": "Fechas de estreno en España",
   "lista": [
     {
-      "dia": "29 dic",
-      "titulo": "Spider-Man: Brand New Day",
+      "dia": "30 dic",
+      "titulo": "Maduritos de cita, temporada 2",
       "donde": "Netflix"
     },
     {
-      "dia": "29 dic",
-      "titulo": "Quitters",
-      "donde": "Angel"
+      "dia": "1 ene",
+      "titulo": "Perfectos conocidos",
+      "donde": "cines"
     },
     {
-      "dia": "30 dic",
-      "titulo": "Anne Rice's Mayfair Witches, temporada 3",
-      "donde": "AMC"
+      "dia": "1 ene",
+      "titulo": "Angry Birds 3: La película",
+      "donde": "cines"
     },
     {
-      "dia": "30 dic",
-      "titulo": "Look Back",
-      "donde": "cines (estreno limitado)"
+      "dia": "1 ene",
+      "titulo": "Vaya tropa",
+      "donde": "cines"
     },
     {
-      "dia": "31 dic",
-      "titulo": "The Day",
-      "donde": "Paramount+"
+      "dia": "1 ene",
+      "titulo": "Ink: El escándalo es noticia",
+      "donde": "cines"
+    },
+    {
+      "dia": "1 ene",
+      "titulo": "Cobarde",
+      "donde": "cines"
     },
     {
       "dia": "1 ene",
@@ -33,13 +38,8 @@
     },
     {
       "dia": "1 ene",
-      "titulo": "Pendulum",
-      "donde": "cines"
-    },
-    {
-      "dia": "2 ene",
-      "titulo": "The Rockford Files",
-      "donde": "NBC"
+      "titulo": "Mark Rober's Schooled!",
+      "donde": "Netflix"
     }
   ]
 }

@@ -1,26 +1,26 @@
 {
-  "periodo": "Fin de semana del 18 al 20 de diciembre, estimaciones en millones de dólares",
-  "fuente": "Box Office Mojo",
-  "lista": [
-    {
-      "titulo": "Avengers: Doomsday",
-      "cifra": "365"
-    },
-    {
-      "titulo": "Dune: Part Three",
-      "cifra": "78"
-    },
-    {
-      "titulo": "Los juegos del hambre: Amanecer en la cosecha",
-      "cifra": "6"
-    },
-    {
-      "titulo": "Año cero: El nacimiento de Cristo",
-      "cifra": "3,2"
-    },
-    {
-      "titulo": "Focker In-Law",
-      "cifra": "2,7"
-    }
-  ]
+ "periodo": "Fin de semana del 25 al 27 de diciembre, estimaciones en millones de dólares",
+ "fuente": "Deadline",
+ "lista": [
+  {
+   "titulo": "Avengers: Doomsday",
+   "cifra": "118"
+  },
+  {
+   "titulo": "Jumanji: Open World",
+   "cifra": "56"
+  },
+  {
+   "titulo": "Dune: Part Three",
+   "cifra": "39,3"
+  },
+  {
+   "titulo": "Licántropo",
+   "cifra": "20"
+  },
+  {
+   "titulo": "The Angry Birds Movie 3",
+   "cifra": "9,65"
+  }
+ ]
 }

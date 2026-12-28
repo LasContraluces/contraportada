@@ -2,39 +2,44 @@
   "nota": "Fechas de estreno en Estados Unidos",
   "lista": [
     {
-      "dia": "16 dic",
-      "titulo": "Beast Games, temporada 3",
-      "donde": "Prime Video"
-    },
-    {
-      "dia": "17 dic",
-      "titulo": "Ted: The Animated Series",
-      "donde": "Peacock"
-    },
-    {
-      "dia": "17 dic",
-      "titulo": "Unaccustomed Earth",
+      "dia": "29 dic",
+      "titulo": "Spider-Man: Brand New Day",
       "donde": "Netflix"
     },
     {
-      "dia": "18 dic",
-      "titulo": "Vengadores: Doomsday y Dune: Part Three",
+      "dia": "29 dic",
+      "titulo": "Quitters",
+      "donde": "Angel"
+    },
+    {
+      "dia": "30 dic",
+      "titulo": "Anne Rice's Mayfair Witches, temporada 3",
+      "donde": "AMC"
+    },
+    {
+      "dia": "30 dic",
+      "titulo": "Look Back",
+      "donde": "cines (estreno limitado)"
+    },
+    {
+      "dia": "31 dic",
+      "titulo": "The Day",
+      "donde": "Paramount+"
+    },
+    {
+      "dia": "1 ene",
+      "titulo": "The Twin",
+      "donde": "Netflix"
+    },
+    {
+      "dia": "1 ene",
+      "titulo": "Pendulum",
       "donde": "cines"
     },
     {
-      "dia": "18 dic",
-      "titulo": "Frisco King",
-      "donde": "Paramount+"
-    },
-    {
-      "dia": "18 dic",
-      "titulo": "Ray Gunn",
-      "donde": "Netflix"
-    },
-    {
-      "dia": "18 dic",
-      "titulo": "Coyote vs. Acme",
-      "donde": "Paramount+"
+      "dia": "2 ene",
+      "titulo": "The Rockford Files",
+      "donde": "NBC"
     }
   ]
 }

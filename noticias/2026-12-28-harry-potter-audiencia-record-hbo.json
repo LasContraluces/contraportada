@@ -1,7 +1,6 @@
 {
   "titulo": "«Harry Potter» logra el mejor estreno de la historia de HBO, con 46,8 millones de espectadores en tres días",
   "seccion": "series",
-  "portada": 1,
   "fecha": "2026-12-28T22:02",
   "entradilla": "El primer episodio supera en 18 millones el récord de «La casa del dragón». HBO Max también ha tenido su mayor número de altas en 24 horas.",
   "cuerpo": [
@@ -17,9 +16,21 @@
   "credito_imagen": "TMDB",
   "pie_imagen": "Imagen de «Harry Potter»",
   "fuentes": [
-    {"nombre": "Variety", "url": "https://variety.com/2026/tv/news/harry-potter-hbo-premiere-ratings-1236985154/"},
-    {"nombre": "Deadline", "url": "https://deadline.com/2026/12/harry-potter-tv-series-premiere-viewership-hbo-1237259303/"},
-    {"nombre": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/tv/tv-news/harry-potter-premiere-hbo-max-ratings-1236786380/"},
-    {"nombre": "TheWrap", "url": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-episodes-1-2-ratings/"}
+    {
+      "nombre": "Variety",
+      "url": "https://variety.com/2026/tv/news/harry-potter-hbo-premiere-ratings-1236985154/"
+    },
+    {
+      "nombre": "Deadline",
+      "url": "https://deadline.com/2026/12/harry-potter-tv-series-premiere-viewership-hbo-1237259303/"
+    },
+    {
+      "nombre": "The Hollywood Reporter",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/harry-potter-premiere-hbo-max-ratings-1236786380/"
+    },
+    {
+      "nombre": "TheWrap",
+      "url": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-episodes-1-2-ratings/"
+    }
   ]
 }

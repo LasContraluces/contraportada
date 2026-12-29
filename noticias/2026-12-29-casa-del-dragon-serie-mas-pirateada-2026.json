@@ -1,0 +1,42 @@
+{
+  "titulo": "«La casa del dragón» es la serie más pirateada de 2026, por delante de «Fallout»",
+  "seccion": "series",
+  "portada": 1,
+  "fecha": "2026-12-29T16:10",
+  "entradilla": "La serie de HBO encabeza la lista anual de TorrentFreak por tercera vez, las mismas que temporadas tiene. Netflix se queda sin ninguna serie entre las diez primeras.",
+  "cuerpo": [
+    "«La casa del dragón» ha sido la serie más descargada en redes de torrents en 2026, según la lista que TorrentFreak publica cada final de año. Ya fue la primera en 2022 y en 2024, así que ha ganado todos los años en los que ha estrenado episodios. La tercera temporada llegó este verano.",
+    "La diferencia con las siguientes es pequeña. TorrentFreak no da cifras absolutas, porque trabaja con estimaciones a partir de una muestra, pero sí una comparación: si las descargas de «La casa del dragón» son 100, las de la segunda temporada de «Fallout», estrenada en diciembre de 2025, son 94. «El caballero de los Siete Reinos», la otra precuela de «Juego de tronos», se queda en 90.",
+    "Por plataformas, Prime Video y Paramount+ tienen tres series cada una entre las diez primeras, y HBO Max, dos. Paramount+ no había colocado ninguna el año pasado. Netflix ha hecho el camino contrario: en 2025 tenía las dos más pirateadas, «Stranger Things» y «El juego del calamar», y este año no aparece. «Silo», de Apple TV, es la única que repite: era séptima y ahora es décima.",
+    "TorrentFreak ha cambiado la forma de contar. Ahora suma todas las descargas de los 60 días posteriores al estreno de cada temporada, para poder comparar las series semanales con las que salen de golpe. Con un recuento por episodio, Netflix tampoco habría entrado. La lista abarca las temporadas estrenadas entre el 1 de diciembre de 2025 y el 30 de noviembre de 2026 y deja fuera el anime. A «Los Anillos de Poder», que volvió en noviembre, aún no se le han cumplido los 60 días y puede adelantar a «MobLand» en el cuarto puesto.",
+    "«Harry Potter» no cuenta para este año porque se estrenó el día de Navidad y pasará a la lista de 2027. En su primer día se descargó más que cualquiera de las diez primeras en un solo día.",
+    "Los datos se refieren solo al tráfico de BitTorrent, una parte pequeña de la piratería. La mayoría de la gente usa hoy webs y servicios de streaming ilegales, que no suelen publicar sus visitas. «Juego de tronos» sigue siendo la serie que más veces ha encabezado la lista, con siete."
+  ],
+  "lista": {
+    "titulo": "Las diez series más pirateadas de 2026",
+    "categorias": [
+      {
+        "categoria": "Descargas estimadas en relación con la primera (= 100)",
+        "nominados": [
+          "1. «La casa del dragón» (HBO Max): 100",
+          "2. «Fallout» (Prime Video): 94",
+          "3. «El caballero de los Siete Reinos» (HBO Max): 90",
+          "4. «MobLand» (Paramount+): 85",
+          "5. «El Señor de los Anillos: Los Anillos de Poder» (Prime Video): 76",
+          "6. «VisionQuest» (Disney+): 73",
+          "7. «Dexter: Resurrección» (Paramount+): 66",
+          "8. «The Boys» (Prime Video): 65",
+          "9. «Tulsa King» (Paramount+): 56",
+          "10. «Silo» (Apple TV): 56"
+        ]
+      }
+    ]
+  },
+  "tmdb": "tv/94997",
+  "imagen": "https://image.tmdb.org/t/p/w1280/etj8E2o0Bud0HkONVQPjyCkIvpv.jpg",
+  "credito_imagen": "TMDB",
+  "pie_imagen": "Imagen de «La casa del dragón»",
+  "fuentes": [
+    {"nombre": "TorrentFreak", "url": "https://torrentfreak.com/house-of-the-dragon-is-the-most-pirated-tv-show-of-2026/"}
+  ]
+}

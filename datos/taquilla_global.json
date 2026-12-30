@@ -1,11 +1,11 @@
 {
-  "periodo": "Fin de semana del 11 al 13 de diciembre, estimaciones en millones de dólares",
+  "periodo": "Fin de semana del 25 al 27 de diciembre, estimaciones en millones de dólares",
   "fuente": "Screen Daily",
   "lista": [
-    {"titulo": "Los juegos del hambre: Amanecer en la cosecha", "cifra": "28,2"},
-    {"titulo": "Hexed", "cifra": "16"},
-    {"titulo": "Año cero: El nacimiento de Cristo", "cifra": "14,2"},
-    {"titulo": "Focker In-Law", "cifra": "13,4"},
-    {"titulo": "Ebenezer", "cifra": "9,8"}
+    {"titulo": "Vengadores: Doomsday", "cifra": "262,6"},
+    {"titulo": "Jumanji: Open World", "cifra": "114"},
+    {"titulo": "Dune: Parte Tres", "cifra": "90"},
+    {"titulo": "King", "cifra": "25,4"},
+    {"titulo": "Werwulf", "cifra": "20"}
   ]
 }

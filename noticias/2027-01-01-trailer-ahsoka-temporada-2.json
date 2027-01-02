@@ -2,7 +2,7 @@
   "titulo": "«Ahsoka» (temporada 2)",
   "seccion": "trailers",
   "fecha": "2027-01-01T13:55",
-  "portada": 1,
+  "portada": 2,
   "entradilla": "Disney+ estrenó el tráiler final de la segunda temporada en la gala de Nochevieja de la ABC. Con Anakin Skywalker de vuelta, los dos primeros episodios llegan el 20 de enero.",
   "cuerpo": [
     "Lucasfilm ha publicado el tráiler final de la segunda temporada de «Star Wars: Ahsoka», que se vio por primera vez en «Dick Clark's New Year's Rockin' Eve», de la cadena ABC. Los dos primeros episodios se estrenan el 20 de enero de 2027 en Disney+. Ese mismo día llega también un pódcast oficial de la serie, presentado por Bryce Dallas Howard, con un repaso episodio a episodio y con invitados como Dave Filoni.",
@@ -20,5 +20,6 @@
       "nombre": "WDWNT",
       "url": "https://wdwnt.com/2026/12/star-wars-ahsoka-season-2-official-trailer-released/"
     }
-  ]
+  ],
+  "puesto": 1
 }

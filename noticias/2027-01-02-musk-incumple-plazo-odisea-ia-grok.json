@@ -1,0 +1,20 @@
+{
+  "titulo": "Elon Musk incumple su plazo para estrenar una versión de «La Odisea» hecha con IA",
+  "seccion": "cine",
+  "fecha": "2027-01-02T14:04",
+  "portada": 2,
+  "entradilla": "Había prometido una película completa con Grok Imagine antes de que acabara 2026. Solo ha salido un primer episodio de siete minutos.",
+  "cuerpo": [
+    "Elon Musk no ha cumplido el plazo que él mismo se puso para estrenar su propia versión de «La Odisea» hecha con Grok Imagine, el generador de imagen y vídeo de IA de su empresa. En julio dijo que haría una «película de larga duración de La Odisea históricamente precisa y fiel al arte de Homero», y que sería antes de que acabara 2026. TheWrap recuerda que la presentó como una alternativa «anti-woke» a la de Christopher Nolan, a cuyo reparto diverso había criticado, con Lupita Nyong'o como Helena de Troya y Elliot Page como Sinón.",
+    "Lo único que se ha publicado es un primer episodio de siete minutos de una serie sobre la obra, hecha con Grok Imagine en colaboración con Wonder Studios y el director Dev Walker. Lleva 8,3 millones de visualizaciones en X, pero muchos usuarios lo han criticado duramente. El crítico de The Telegraph lo describió como «tan inquietante que se siente el tic en los ojos» por su «descuidada truculencia», y el colaborador de Forbes Erik Kain dijo que era «una de las peores películas que he visto».",
+    "Mientras tanto, «La Odisea» de Nolan ha superado los 1.000 millones de dólares en todo el mundo y es la película más taquillera de su director, la más taquillera con calificación R de la historia, el mayor estreno de la historia en IMAX y la película más taquillera de Universal."
+  ],
+  "imagen": "/imagenes/elon-musk-odisea-ia.jpg",
+  "pie_imagen": "Elon Musk",
+  "fuentes": [
+    {
+      "nombre": "TheWrap",
+      "url": "https://www.thewrap.com/creative-content/movies/elon-musk-the-odyssey-ai-film-grok-imagine-2026-deadline-missed/"
+    }
+  ]
+}
